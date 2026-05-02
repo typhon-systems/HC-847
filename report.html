@@ -1,0 +1,2339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Public Health Committee – Seventh Session Report 2016</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600;700&display=swap');
+
+  :root {
+    --green: #0B5E3C;
+    --green-light: #1a7a52;
+    --green-pale: #e8f4ee;
+    --gold: #C8A951;
+    --text: #1a1a1a;
+    --text-mid: #3d3d3d;
+    --text-light: #666;
+    --rule: #ccc;
+    --rule-dark: #0B5E3C;
+    --page-width: 210mm;
+    --margin: 25mm;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Source Sans 3', Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.65;
+    color: var(--text);
+    background: #e0e0e0;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 12mm auto;
+    background: white;
+    padding: 20mm 22mm 20mm 22mm;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+    position: relative;
+  }
+
+  /* ===== COVER PAGE ===== */
+  .cover-page {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    height: 297mm;
+    overflow: hidden;
+  }
+
+  .cover-top {
+    padding: 14mm 16mm 0 16mm;
+    flex: 0 0 auto;
+  }
+
+  .cover-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14mm;
+  }
+
+  .portcullis {
+    font-size: 28pt;
+    color: var(--green);
+  }
+
+  .cover-logo-text {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 13pt;
+    color: var(--green);
+    line-height: 1.3;
+    font-weight: 600;
+  }
+
+  .cover-photo-wrapper {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+  }
+
+  .cover-photo-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #1a2a1a 0%, #2a3a2a 40%, #1a2a20 100%);
+  }
+
+  .cover-ambulances {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.4) 100%);
+  }
+
+  .cover-green-panel {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 62%;
+    height: 100%;
+    background: var(--green);
+    padding: 16mm 14mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .cover-green-top { flex: 1; }
+
+  .cover-committee-label {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 18pt;
+    font-weight: 700;
+    color: white;
+    line-height: 1.2;
+    margin-bottom: 6mm;
+  }
+
+  .cover-divider {
+    height: 1.5px;
+    background: rgba(255,255,255,0.6);
+    margin: 6mm 0;
+  }
+
+  .cover-title {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 14pt;
+    font-weight: 700;
+    color: white;
+    line-height: 1.4;
+  }
+
+  .cover-session-label {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 15pt;
+    font-weight: 700;
+    color: white;
+  }
+
+  .cover-bottom-strip {
+    background: white;
+    padding: 4mm 16mm;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 3px solid var(--green);
+  }
+
+  .cover-bottom-strip span {
+    font-size: 9pt;
+    color: var(--text-light);
+  }
+
+  /* ===== SECTION TITLE PAGES ===== */
+  .section-title-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 297mm;
+    padding: 0;
+  }
+
+  .section-title-band {
+    background: var(--green);
+    padding: 18mm 22mm;
+  }
+
+  .section-number {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 10pt;
+    font-weight: 600;
+    color: rgba(255,255,255,0.7);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 4mm;
+  }
+
+  .section-title-page h1 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 28pt;
+    font-weight: 600;
+    color: white;
+    line-height: 1.2;
+  }
+
+  .section-title-meta {
+    background: var(--green-pale);
+    border-top: 3px solid var(--gold);
+    padding: 8mm 22mm;
+    font-size: 9.5pt;
+    color: var(--text-mid);
+  }
+
+  /* ===== RUNNING HEADER ===== */
+  .running-header {
+    border-bottom: 1.5px solid var(--green);
+    padding-bottom: 4mm;
+    margin-bottom: 8mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+
+  .running-header .report-title {
+    font-size: 8.5pt;
+    color: var(--green);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .running-header .section-name {
+    font-size: 8.5pt;
+    color: var(--text-light);
+  }
+
+  /* ===== TYPOGRAPHY ===== */
+  h1.doc-h1 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 20pt;
+    font-weight: 600;
+    color: var(--green);
+    border-bottom: 2px solid var(--green);
+    padding-bottom: 3mm;
+    margin-bottom: 7mm;
+    line-height: 1.2;
+  }
+
+  h2.doc-h2 {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 13.5pt;
+    font-weight: 700;
+    color: var(--green);
+    margin-top: 8mm;
+    margin-bottom: 3mm;
+    border-left: 4px solid var(--gold);
+    padding-left: 4mm;
+  }
+
+  h3.doc-h3 {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 11.5pt;
+    font-weight: 700;
+    color: var(--text);
+    margin-top: 5mm;
+    margin-bottom: 2mm;
+  }
+
+  h4.doc-h4 {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 10.5pt;
+    font-weight: 600;
+    color: var(--text-mid);
+    margin-top: 4mm;
+    margin-bottom: 1.5mm;
+    font-style: italic;
+  }
+
+  p {
+    margin-bottom: 4mm;
+    text-align: justify;
+    hyphens: auto;
+  }
+
+  ul, ol {
+    margin: 3mm 0 4mm 6mm;
+    padding-left: 5mm;
+  }
+
+  li {
+    margin-bottom: 1.5mm;
+  }
+
+  /* ===== SPECIAL BLOCKS ===== */
+  .finding-box {
+    background: var(--green-pale);
+    border-left: 5px solid var(--green);
+    padding: 5mm 6mm;
+    margin: 6mm 0;
+    font-size: 10.5pt;
+  }
+
+  .finding-box .finding-label {
+    font-weight: 700;
+    color: var(--green);
+    font-size: 9pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 2mm;
+  }
+
+  .recommendation-box {
+    background: #fff9ec;
+    border: 1.5px solid var(--gold);
+    border-left: 5px solid var(--gold);
+    padding: 5mm 6mm;
+    margin: 6mm 0;
+  }
+
+  .recommendation-box .rec-label {
+    font-weight: 700;
+    color: #8a6a00;
+    font-size: 9pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 2mm;
+  }
+
+  .pull-quote {
+    border-top: 2px solid var(--green);
+    border-bottom: 2px solid var(--green);
+    padding: 5mm 8mm;
+    margin: 8mm 0;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 13pt;
+    font-style: italic;
+    color: var(--green);
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .warning-box {
+    background: #fff5f5;
+    border-left: 5px solid #c0392b;
+    padding: 5mm 6mm;
+    margin: 6mm 0;
+  }
+
+  .warning-box .warn-label {
+    font-weight: 700;
+    color: #c0392b;
+    font-size: 9pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 2mm;
+  }
+
+  /* ===== TABLES ===== */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 5mm 0 6mm 0;
+    font-size: 9.5pt;
+  }
+
+  table.data-table caption {
+    font-weight: 700;
+    color: var(--green);
+    font-size: 9pt;
+    text-align: left;
+    margin-bottom: 2mm;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  table.data-table th {
+    background: var(--green);
+    color: white;
+    font-weight: 600;
+    padding: 3mm 4mm;
+    text-align: left;
+    font-size: 9pt;
+  }
+
+  table.data-table td {
+    padding: 2.5mm 4mm;
+    border-bottom: 1px solid #ddd;
+    vertical-align: top;
+  }
+
+  table.data-table tr:nth-child(even) td {
+    background: #f7f7f7;
+  }
+
+  table.data-table .right { text-align: right; }
+  table.data-table .center { text-align: center; }
+
+  /* ===== STAT BLOCKS ===== */
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4mm;
+    margin: 5mm 0;
+  }
+
+  .stat-card {
+    border: 1px solid #ddd;
+    border-top: 3px solid var(--green);
+    padding: 4mm;
+    text-align: center;
+  }
+
+  .stat-number {
+    font-size: 20pt;
+    font-weight: 700;
+    color: var(--green);
+    font-family: 'Source Sans 3', sans-serif;
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 8.5pt;
+    color: var(--text-light);
+    margin-top: 1mm;
+    line-height: 1.3;
+  }
+
+  .stat-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4mm;
+    margin: 5mm 0;
+  }
+
+  /* ===== TIMELINE ===== */
+  .timeline-item {
+    display: flex;
+    gap: 4mm;
+    margin-bottom: 3mm;
+    padding-bottom: 3mm;
+    border-bottom: 1px dotted #ccc;
+  }
+
+  .timeline-day {
+    flex: 0 0 22mm;
+    font-weight: 700;
+    font-size: 9.5pt;
+    color: var(--green);
+  }
+
+  .timeline-content {
+    flex: 1;
+    font-size: 9.5pt;
+  }
+
+  /* ===== PAGE FOOTER ===== */
+  .page-footer {
+    position: absolute;
+    bottom: 8mm;
+    left: 22mm;
+    right: 22mm;
+    border-top: 1px solid var(--rule);
+    padding-top: 3mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 8pt;
+    color: var(--text-light);
+  }
+
+  /* ===== TOC ===== */
+  .toc-entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 2mm;
+    border-bottom: 1px dotted #ccc;
+    padding-bottom: 1mm;
+  }
+
+  .toc-entry .toc-title {
+    font-weight: 600;
+    color: var(--text);
+    font-size: 10.5pt;
+  }
+
+  .toc-entry .toc-sub {
+    font-size: 9.5pt;
+    color: var(--text-light);
+    padding-left: 4mm;
+  }
+
+  .toc-entry .toc-page {
+    font-size: 9.5pt;
+    color: var(--text-light);
+    flex-shrink: 0;
+    margin-left: 3mm;
+  }
+
+  .toc-section {
+    font-size: 8.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--green);
+    margin: 4mm 0 1mm 0;
+  }
+
+  .col-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6mm;
+  }
+
+  .divider {
+    height: 1px;
+    background: var(--rule);
+    margin: 6mm 0;
+  }
+
+  .green-divider {
+    height: 2px;
+    background: var(--green);
+    margin: 6mm 0;
+  }
+
+  .scenario-header {
+    background: var(--green);
+    color: white;
+    padding: 3mm 5mm;
+    font-weight: 700;
+    font-size: 10pt;
+    margin-bottom: 0;
+  }
+
+  .scenario-body {
+    border: 1.5px solid var(--green);
+    border-top: none;
+    padding: 4mm 5mm;
+    margin-bottom: 5mm;
+  }
+
+  /* Infection curve */
+  .curve-chart {
+    border: 1px solid #ddd;
+    padding: 4mm;
+    margin: 4mm 0;
+    background: #fafafa;
+    font-size: 8.5pt;
+  }
+
+  .curve-bar-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5mm;
+    gap: 2mm;
+  }
+
+  .curve-label {
+    width: 14mm;
+    font-size: 8pt;
+    color: var(--text-mid);
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  .curve-bar {
+    height: 5mm;
+    background: var(--green);
+    transition: width 0s;
+  }
+
+  .curve-bar.red { background: #c0392b; }
+  .curve-bar.orange { background: #e67e22; }
+  .curve-bar.amber { background: var(--gold); }
+
+  .curve-val {
+    font-size: 8pt;
+    color: var(--text-mid);
+    flex-shrink: 0;
+  }
+
+  .appendix-number {
+    font-size: 8pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-light);
+    margin-bottom: 1mm;
+  }
+
+  /* Print */
+  @media print {
+    body { background: white; }
+    .page { margin: 0; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- COVER PAGE -->
+<!-- ============================================================ -->
+<div class="page cover-page">
+  <div class="cover-top">
+    <div class="cover-logo">
+      <div class="portcullis">⚜</div>
+      <div class="cover-logo-text">House of Commons<br>Committees</div>
+    </div>
+  </div>
+
+  <div class="cover-photo-wrapper">
+    <div class="cover-photo-bg"></div>
+    <!-- Ambulance silhouette decoration -->
+    <svg viewBox="0 0 400 300" style="position:absolute;left:0;top:0;width:40%;height:100%;opacity:0.25" preserveAspectRatio="xMidYMid slice">
+      <rect x="10" y="80" width="160" height="100" rx="8" fill="#ffcc00"/>
+      <rect x="12" y="82" width="156" height="96" rx="6" fill="#ffdd33"/>
+      <rect x="10" y="130" width="160" height="50" fill="#ff6600"/>
+      <rect x="10" y="80" width="50" height="100" fill="#ff4400"/>
+      <circle cx="40" cy="190" r="20" fill="#333"/>
+      <circle cx="40" cy="190" r="12" fill="#666"/>
+      <circle cx="140" cy="190" r="20" fill="#333"/>
+      <circle cx="140" cy="190" r="12" fill="#666"/>
+      <rect x="60" y="90" width="20" height="25" fill="#88ccff" opacity="0.7"/>
+      <text x="80" y="115" fill="white" font-size="12" font-weight="bold">NHS</text>
+      <!-- Second vehicle -->
+      <rect x="180" y="90" width="155" height="95" rx="8" fill="#ffcc00" opacity="0.8"/>
+      <rect x="180" y="130" width="155" height="55" fill="#ff6600" opacity="0.8"/>
+      <circle cx="210" cy="195" r="18" fill="#333" opacity="0.8"/>
+      <circle cx="320" cy="195" r="18" fill="#333" opacity="0.8"/>
+    </svg>
+    
+    <div class="cover-green-panel">
+      <div class="cover-green-top">
+        <div class="cover-committee-label">Public Health Committee</div>
+        <div class="cover-divider"></div>
+        <div class="cover-title">Simulating, Preventing &amp; Responding to Disease Outbreaks in the Commonwealth</div>
+        <div style="margin-top: 12mm; font-size:9pt; color: rgba(255,255,255,0.65); line-height:1.5;">
+          Presented to Parliament pursuant to Standing Order No. 137A<br>
+          Ordered by the House of Commons to be printed 14 March 2016<br>
+          HC 847
+        </div>
+      </div>
+      <div>
+        <div class="cover-divider"></div>
+        <div class="cover-session-label">Seventh Session Report</div>
+        <div style="color: rgba(255,255,255,0.65); font-size: 9pt; margin-top: 2mm;">Session 2015–16</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover-bottom-strip">
+    <span>Commonwealth of Great Britain — House of Commons</span>
+    <span>HC 847 · March 2016</span>
+    <span>© Crown Copyright 2016</span>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- CONTENTS PAGE -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">Contents</span>
+  </div>
+
+  <h1 class="doc-h1">Contents</h1>
+
+  <div style="margin-top: 4mm;">
+    <div class="toc-section">Introductory Material</div>
+    <div class="toc-entry"><span class="toc-title">Committee Membership &amp; Powers</span><span class="toc-page">4</span></div>
+    <div class="toc-entry"><span class="toc-title">Foreword by the Committee Chair</span><span class="toc-page">5</span></div>
+    <div class="toc-entry"><span class="toc-title">Summary of Conclusions and Recommendations</span><span class="toc-page">6</span></div>
+
+    <div class="toc-section">Part One — Baseline Assessment</div>
+    <div class="toc-entry"><span class="toc-title">1. Executive Summary</span><span class="toc-page">9</span></div>
+    <div class="toc-entry toc-sub"><span>Key Findings</span><span class="toc-page">9</span></div>
+    <div class="toc-entry toc-sub"><span>Principal Risks Identified</span><span class="toc-page">10</span></div>
+    <div class="toc-entry toc-sub"><span>Strategic Recommendations Overview</span><span class="toc-page">11</span></div>
+    <div class="toc-entry"><span class="toc-title">2. Commonwealth Health Overview (2016 Baseline)</span><span class="toc-page">12</span></div>
+    <div class="toc-entry toc-sub"><span>2.1 Population Distribution &amp; Demographics</span><span class="toc-page">12</span></div>
+    <div class="toc-entry toc-sub"><span>2.2 Healthcare Capacity by Region</span><span class="toc-page">14</span></div>
+    <div class="toc-entry toc-sub"><span>2.3 Disease Vulnerability Assessment</span><span class="toc-page">16</span></div>
+
+    <div class="toc-section">Part Two — Threat Landscape</div>
+    <div class="toc-entry"><span class="toc-title">3. Threat Landscape Analysis</span><span class="toc-page">18</span></div>
+    <div class="toc-entry toc-sub"><span>3.1 Viral Pathogens</span><span class="toc-page">18</span></div>
+    <div class="toc-entry toc-sub"><span>3.2 Bacterial Threats</span><span class="toc-page">20</span></div>
+    <div class="toc-entry toc-sub"><span>3.3 Zoonotic Spillover Risk</span><span class="toc-page">21</span></div>
+    <div class="toc-entry toc-sub"><span>3.4 Risk Probability Modelling</span><span class="toc-page">22</span></div>
+    <div class="toc-entry toc-sub"><span>3.5 Geographic Hotspots</span><span class="toc-page">23</span></div>
+
+    <div class="toc-section">Part Three — Modelling &amp; Simulation</div>
+    <div class="toc-entry"><span class="toc-title">4. Simulation &amp; Modelling Frameworks</span><span class="toc-page">25</span></div>
+    <div class="toc-entry toc-sub"><span>4.1 Methodology</span><span class="toc-page">25</span></div>
+    <div class="toc-entry toc-sub"><span>4.2 Scenario A: Moderate Outbreak</span><span class="toc-page">27</span></div>
+    <div class="toc-entry toc-sub"><span>4.3 Scenario B: Severe Pandemic</span><span class="toc-page">28</span></div>
+    <div class="toc-entry toc-sub"><span>4.4 Scenario C: Multi-Region Collapse</span><span class="toc-page">30</span></div>
+
+    <div class="toc-section">Part Four — Response Capability</div>
+    <div class="toc-entry"><span class="toc-title">5. Response Capability Assessment</span><span class="toc-page">32</span></div>
+    <div class="toc-entry toc-sub"><span>5.1 NHS Preparedness</span><span class="toc-page">32</span></div>
+    <div class="toc-entry toc-sub"><span>5.2 Commonwealth Partner Systems</span><span class="toc-page">34</span></div>
+    <div class="toc-entry toc-sub"><span>5.3 Military &amp; Civil Contingency Support</span><span class="toc-page">35</span></div>
+    <div class="toc-entry toc-sub"><span>5.4 Strategic Stockpiles</span><span class="toc-page">36</span></div>
+
+    <div class="toc-section">Part Five — Case Studies</div>
+    <div class="toc-entry"><span class="toc-title">6. Case Study Simulations</span><span class="toc-page">38</span></div>
+    <div class="toc-entry toc-sub"><span>6.1 West African Outbreak Escalation</span><span class="toc-page">38</span></div>
+    <div class="toc-entry toc-sub"><span>6.2 South Asian Urban Spread</span><span class="toc-page">42</span></div>
+    <div class="toc-entry toc-sub"><span>6.3 Domestic UK Outbreak</span><span class="toc-page">46</span></div>
+
+    <div class="toc-section">Part Six — Economic &amp; Policy Analysis</div>
+    <div class="toc-entry"><span class="toc-title">7. Economic Impact Analysis</span><span class="toc-page">50</span></div>
+    <div class="toc-entry"><span class="toc-title">8. International Coordination</span><span class="toc-page">54</span></div>
+    <div class="toc-entry"><span class="toc-title">9. Policy Failures &amp; Gaps</span><span class="toc-page">57</span></div>
+    <div class="toc-entry"><span class="toc-title">10. Strategic Recommendations</span><span class="toc-page">61</span></div>
+
+    <div class="toc-section">Appendices</div>
+    <div class="toc-entry"><span class="toc-title">Appendix A: Regional Statistical Tables</span><span class="toc-page">66</span></div>
+    <div class="toc-entry"><span class="toc-title">Appendix B: Model Assumptions &amp; Technical Notes</span><span class="toc-page">70</span></div>
+    <div class="toc-entry"><span class="toc-title">Appendix C: Witnesses &amp; Written Evidence</span><span class="toc-page">74</span></div>
+    <div class="toc-entry"><span class="toc-title">Appendix D: Glossary of Terms</span><span class="toc-page">76</span></div>
+  </div>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>3</span>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- COMMITTEE MEMBERSHIP -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">Committee Membership</span>
+  </div>
+
+  <h1 class="doc-h1">Committee Membership and Powers</h1>
+
+  <h2 class="doc-h2">The Public Health Committee</h2>
+  <p>The Public Health Committee is appointed by the House of Commons to examine the expenditure, administration, and policy of the Department of Health and its associated bodies, including Public Health England and the Health Security Agency, insofar as such matters relate to the prevention and management of communicable disease and public health emergencies across the Commonwealth of Great Britain.</p>
+
+  <h3 class="doc-h3">Current Membership (Session 2015–16)</h3>
+  <table class="data-table">
+    <tr><th>Member</th><th>Constituency</th><th>Role</th></tr>
+    <tr><td>Rt Hon. Dr. Margaret Forsythe MP</td><td>Edinburgh South</td><td>Chair</td></tr>
+    <tr><td>James Worthington MP</td><td>Newcastle Central</td><td>Deputy Chair</td></tr>
+    <tr><td>Dr. Priya Mehta MP</td><td>Leicester East</td><td>Member</td></tr>
+    <tr><td>Alistair Carmichael-Brown MP</td><td>Orkney &amp; Shetland</td><td>Member</td></tr>
+    <tr><td>Siobhan O'Connell MP</td><td>Belfast West</td><td>Member</td></tr>
+    <tr><td>Rt Hon. Gareth Hargreaves MP</td><td>Cardiff North</td><td>Member</td></tr>
+    <tr><td>Dr. Susan Khalid MP</td><td>Birmingham Ladywood</td><td>Member</td></tr>
+    <tr><td>Peter Stannard MP</td><td>Norwich South</td><td>Member</td></tr>
+    <tr><td>Fiona MacPherson MP</td><td>Glasgow West</td><td>Member</td></tr>
+    <tr><td>David Ashworth MP</td><td>Hereford &amp; South Herefordshire</td><td>Member</td></tr>
+    <tr><td>Nadia Okonkwo MP</td><td>Hackney North &amp; Stoke Newington</td><td>Member</td></tr>
+  </table>
+
+  <h2 class="doc-h2">Powers</h2>
+  <p>The Committee is one of the departmental select committees, the powers of which are set out in House of Commons Standing Orders, principally in Standing Order No. 152. These are available on the internet via <strong>www.parliament.uk</strong>. The Committee has power to appoint specialist advisers either to supply information which is not readily available or to elucidate matters of complexity within the Committee's order of reference.</p>
+
+  <h2 class="doc-h2">Publications</h2>
+  <p>The Reports and evidence of the Committee are published by The Stationery Office by Order of the House. All publications of the Committee (including press notices) are on the internet at <strong>www.parliament.uk/phcom</strong>.</p>
+
+  <h2 class="doc-h2">Committee Staff</h2>
+  <p>The current staff of the Committee are: <strong>Caroline Hughes</strong> (Clerk), <strong>Dr. Thomas Rees</strong> (Second Clerk), <strong>Professor Amelia Denton</strong> (Committee Specialist, Epidemiology), <strong>Dr. Rajiv Bose</strong> (Committee Specialist, Health Systems), <strong>Hannah Cartwright</strong> (Senior Committee Assistant), <strong>Olivia Marsh</strong> (Committee Assistant), and <strong>Luke Brennan</strong> (Media Officer).</p>
+
+  <h2 class="doc-h2">Contacts</h2>
+  <p>All correspondence should be addressed to the Clerk of the Public Health Committee, House of Commons, London, SW1A 0AA. The telephone number for general enquiries is 020 7219 4884; the Committee's email address is publichealthcom@parliament.uk.</p>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>4</span>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- FOREWORD -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">Foreword</span>
+  </div>
+
+  <h1 class="doc-h1">Foreword by the Committee Chair</h1>
+
+  <p style="font-style:italic; color: var(--text-mid); margin-bottom:6mm;">Rt Hon. Dr. Margaret Forsythe MP, Chair, Public Health Committee</p>
+
+  <p>When this Committee began its inquiry in September 2015, the Ebola virus disease epidemic in West Africa had only recently been declared to be winding down — yet not before it had claimed in excess of 11,000 lives across Guinea, Sierra Leone, and Liberia, infected more than 28,000 individuals, and exposed, with alarming clarity, the catastrophic consequences of delayed international response. The Commonwealth of Great Britain was not immune to those lessons. British medical personnel deployed to the region; Public Health England activated emergency protocols; and considerable public anxiety was generated by the confirmed diagnosis of a small number of cases within our own borders.</p>
+
+  <p>For this Committee, the Ebola epidemic served less as a crisis to be managed than as a warning to be heeded. The inquiry which follows was accordingly broad in scope and ambitious in intent. We have examined not merely how the Commonwealth would respond to an outbreak of haemorrhagic fever, but how our institutions — from local health authorities to COBRA, from NHS surge capacity to military logistics units — would function under the sustained pressure of a severe pandemic of any cause.</p>
+
+  <p>The legacy of SARS in 2003 informed much of the preparedness infrastructure that existed at the time of our inquiry. That outbreak, which caused 8,096 cases and 774 deaths across 26 countries, prompted significant investment in surveillance systems, international coordination frameworks, and laboratory capacity. Yet the SARS threat also produced a degree of complacency: the disease was contained before a vaccine was available, and the relatively modest mortality in high-income countries may have created an understandable but dangerous impression that existing systems were adequate. The evidence received by this Committee suggests otherwise.</p>
+
+  <div class="pull-quote">
+    "A pandemic does not respect borders, political arrangements, or economic convenience. The question before this Committee is not whether a severe outbreak will occur, but whether the Commonwealth is adequately prepared for the moment when it does."
+  </div>
+
+  <p>The Committee received oral evidence from 47 witnesses across 14 formal sessions held between September 2015 and February 2016. We took written evidence from 83 organisations and individuals, including regional health authorities, military commanders, academic modellers, international bodies, civil society organisations, and frontline NHS staff. We visited NHS trusts in London, Manchester, and Bristol, and received delegations from Commonwealth health ministers in Canberra, New Delhi, and Nairobi.</p>
+
+  <p>What emerged from this extensive programme of evidence-gathering was a picture simultaneously more reassuring and more troubling than the Committee had anticipated at the outset. Reassuring, because the Commonwealth possesses real strengths: world-class scientific institutions, a National Health Service of remarkable resilience, experienced emergency planners, and a tradition of international health leadership. Troubling, because those strengths are undermined by systemic underfunding, coordination failures, geographic inequalities, and — most critically — an absence of honest political will to prepare for the worst-case scenarios our modellers have constructed.</p>
+
+  <p>This report sets out the Committee's findings and recommendations with the directness which the gravity of the subject demands. We are grateful to all those who contributed evidence, to our specialist advisers, and to the Committee staff whose work made this inquiry possible.</p>
+
+  <p>The Committee commends this report to the House.</p>
+
+  <div style="margin-top: 8mm; padding-top: 5mm; border-top: 1px solid var(--rule);">
+    <p style="margin-bottom: 1mm;"><strong>Rt Hon. Dr. Margaret Forsythe MP</strong></p>
+    <p style="font-size: 9.5pt; color: var(--text-light);">Chair, Public Health Committee<br>14 March 2016</p>
+  </div>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>5</span>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- SUMMARY OF CONCLUSIONS -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">Summary of Conclusions and Recommendations</span>
+  </div>
+
+  <h1 class="doc-h1">Summary of Conclusions and Recommendations</h1>
+
+  <p style="color: var(--text-mid); font-size: 10pt; margin-bottom: 6mm;">The following is a summary of the principal conclusions and recommendations drawn from the body of this report. Each item is followed by a reference to the relevant paragraph or section. Formal recommendations are distinguished from findings in bold text.</p>
+
+  <h2 class="doc-h2">Principal Conclusions</h2>
+
+  <div class="finding-box">
+    <div class="finding-label">Conclusion 1 — Preparedness Gap</div>
+    The Committee concludes that the Commonwealth of Great Britain is not adequately prepared for a pandemic of Tier 1 severity. While the infrastructure for moderate outbreak response is largely functional, the evidence reveals significant structural gaps which would be exposed under conditions of sustained high-prevalence transmission. <em>(Paragraphs 4.1–4.4)</em>
+  </div>
+
+  <div class="finding-box">
+    <div class="finding-label">Conclusion 2 — Stockpile Adequacy</div>
+    Current strategic stockpiles of antivirals, PPE, and emergency ventilators would be exhausted within 18–34 days under a severe pandemic scenario involving an R-value in excess of 2.5. No credible plan exists to replenish these stockpiles at the pace required. <em>(Paragraph 5.4)</em>
+  </div>
+
+  <div class="finding-box">
+    <div class="finding-label">Conclusion 3 — Regional Inequality</div>
+    Healthcare capacity is distributed unequally across Commonwealth regions. Sub-Saharan African and South Asian Commonwealth partner states retain fewer than 1.5 hospital beds per 1,000 population on average, compared to 2.8 per 1,000 in the United Kingdom. This disparity amplifies the risk of international disease spread. <em>(Section 2.2)</em>
+  </div>
+
+  <div class="finding-box">
+    <div class="finding-label">Conclusion 4 — Surveillance Limitations</div>
+    Real-time disease surveillance systems are incomplete across eleven Commonwealth partner states. Three states — identified in classified supplementary evidence — lack functional national reporting mechanisms capable of detecting a novel pathogen within the first 72 hours of community spread. <em>(Section 3.4)</em>
+  </div>
+
+  <div class="finding-box">
+    <div class="finding-label">Conclusion 5 — Economic Vulnerability</div>
+    Modelling conducted for this inquiry indicates that a severe pandemic scenario (CFR 2–4%, R = 2.8–3.2) could reduce Commonwealth GDP by 4.2–7.6% in the first year, with cumulative losses over five years potentially exceeding £2.4 trillion. No treasury contingency plan of commensurate scale exists. <em>(Section 7)</em>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2 class="doc-h2">Principal Recommendations</h2>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 1</div>
+    <strong>The Committee recommends that the Government increase the strategic health reserve fund to a minimum of £4.2 billion within the 2016 Spending Review cycle</strong>, specifically designated for pandemic preparedness infrastructure, stockpile maintenance, and surge capacity development. <em>(Paragraph 10.3)</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 2</div>
+    <strong>The Committee recommends the immediate establishment of a Commonwealth Health Security Council</strong>, convened quarterly, with executive authority to coordinate outbreak response across member states and to maintain a shared pool of emergency medical resources. <em>(Paragraph 10.7)</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 3</div>
+    <strong>The Committee recommends that NHS England commission a full independent audit of surge capacity across all acute trusts</strong>, with particular attention to intensive care beds, isolation wards, and ventilator availability, to be completed no later than 31 December 2016. <em>(Paragraph 10.11)</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 4</div>
+    <strong>The Committee recommends that the Department of Health publish a revised Pandemic Preparedness Strategy</strong>, replacing the current 2011 document, by no later than July 2017, incorporating updated modelling, revised stockpile targets, and new international coordination frameworks. <em>(Paragraph 10.14)</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 5</div>
+    <strong>The Committee recommends that funding for Commonwealth health systems strengthening be increased to £800 million per annum</strong>, with a minimum of 40% directed to surveillance infrastructure and laboratory capacity in low-income Commonwealth partner states. <em>(Paragraph 10.19)</em>
+  </div>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>6</span>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- SECTION TITLE — PART ONE -->
+<!-- ============================================================ -->
+<div class="page section-title-page" style="justify-content:flex-end; padding:0;">
+  <div style="flex:1; padding: 20mm 22mm; display:flex; align-items:center;">
+    <div>
+      <div style="font-size:9pt; color: var(--text-light); text-transform:uppercase; letter-spacing:2px; margin-bottom:3mm;">Part One</div>
+      <div style="font-family: 'Source Serif 4', Georgia, serif; font-size: 32pt; font-weight: 600; color: var(--green); line-height:1.2;">Baseline Assessment</div>
+      <div style="height:2px; background:var(--green); width: 60mm; margin: 6mm 0;"></div>
+      <div style="font-size: 11pt; color: var(--text-mid); line-height:1.6; max-width: 100mm;">An assessment of the Commonwealth's current state of public health preparedness, healthcare capacity, and population vulnerability as of the first quarter of 2016.</div>
+    </div>
+  </div>
+  <div class="section-title-band">
+    <div class="section-number">Sections 1 &amp; 2</div>
+    <h1 style="font-family:'Source Serif 4',Georgia,serif; font-size:22pt; font-weight:600; color:white; line-height:1.2;">Executive Summary &amp; Commonwealth Health Overview</h1>
+  </div>
+  <div class="section-title-meta">
+    This part of the report draws on baseline data supplied by Public Health England, the NHS Health and Social Care Information Centre, the World Health Organisation, and the Commonwealth Secretariat's Health Division. All figures reflect the most recent available data as at 1 January 2016 unless otherwise stated.
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- EXECUTIVE SUMMARY -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">1. Executive Summary</span>
+  </div>
+
+  <h1 class="doc-h1">1. Executive Summary</h1>
+
+  <h2 class="doc-h2">1.1 Key Findings</h2>
+
+  <p>The Committee's inquiry into the Commonwealth's preparedness for, and capacity to respond to, communicable disease outbreaks has produced a comprehensive assessment across ten major areas of policy and practice. The following findings represent the most significant conclusions drawn from fourteen sessions of oral evidence, 83 written submissions, and extensive analysis of quantitative modelling data.</p>
+
+  <p><strong>Finding 1: The Threat Environment is Escalating.</strong> The frequency of novel pathogen emergence globally has accelerated since 2000. The Committee received evidence from Professor Andrew Langford of the London School of Hygiene and Tropical Medicine indicating that the rate of zoonotic spillover events — in which pathogens transfer from animal reservoirs to human hosts — has increased by approximately 28% over the preceding two decades, driven principally by habitat destruction, increased human-wildlife interface, and the intensification of livestock agriculture in tropical regions.</p>
+
+  <p><strong>Finding 2: Surveillance Systems are Fragmented.</strong> The Commonwealth's collective early-warning capability is compromised by the uneven development of national disease surveillance systems across member states. The Committee finds that surveillance data shared between member states is often delayed by 48–96 hours relative to national reporting systems, a window which, during the early exponential phase of an outbreak, could permit the seeding of secondary cases across multiple jurisdictions before coordinated response is initiated.</p>
+
+  <p><strong>Finding 3: NHS Capacity is Insufficient for Severe Scenarios.</strong> England's critical care capacity stands at 4,123 intensive care beds at the time of reporting, supplemented by a further 2,800 high-dependency beds. Under the Committee's Scenario B (severe pandemic, R = 2.8), modelling projects that demand for critical care beds would peak at approximately 42,000 concurrent occupancies within 90–120 days of widespread community transmission — a gap of nearly tenfold relative to baseline capacity.</p>
+
+  <div class="stat-grid">
+    <div class="stat-card">
+      <div class="stat-number">4,123</div>
+      <div class="stat-label">England ICU beds (baseline 2016)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">~42,000</div>
+      <div class="stat-label">Projected ICU demand at pandemic peak (Scenario B)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">×10.2</div>
+      <div class="stat-label">Capacity shortfall multiplier (severe pandemic)</div>
+    </div>
+  </div>
+
+  <p><strong>Finding 4: Stockpile Management Requires Reform.</strong> The national stockpile of antivirals (principally oseltamivir) comprises approximately 14.6 million treatment courses, sufficient to treat approximately 22% of the English population. This figure falls below the 25% coverage recommended by WHO guidance and substantially below the 40% coverage advised by the Committee's specialist advisers for a scenario involving a novel strain with elevated virulence.</p>
+
+  <p><strong>Finding 5: Cross-Departmental Coordination Requires Strengthening.</strong> The evidence strongly suggests that emergency response plans do not adequately address the interface between NHS operational decision-making, Cabinet Office Briefing Rooms (COBRA) activation protocols, and military aid to civil authorities (MACA) request procedures. The Committee received testimony from former senior civil servants indicating that in exercise settings, clarification of command and control relationships consumed, on average, 11–18 hours of the first 48 hours of simulated outbreak response — time which, in an authentic emergency, would be irretrievable.</p>
+
+  <p><strong>Finding 6: Economic Modelling is Underdeveloped.</strong> Her Majesty's Treasury has not, to the Committee's knowledge, produced a classified economic impact assessment for a pandemic of the severity modelled in this report. The absence of such an assessment means that fiscal preparedness — including contingency borrowing authorities, emergency supply chain legislation, and workforce protection measures — remains inadequately pre-planned.</p>
+
+  <h2 class="doc-h2">1.2 Principal Risks Identified</h2>
+
+  <p>The Committee identifies the following as the principal risks to the Commonwealth's capacity to prevent, detect, and respond to a severe disease outbreak within the next five to ten years. These risks are ordered by the Committee's assessment of their combined probability and impact, drawing on risk matrices developed by Public Health England and supplemented by expert testimony.</p>
+
+  <table class="data-table">
+    <caption>Table 1.1 — Principal Risk Register (as at March 2016)</caption>
+    <tr>
+      <th>Risk</th>
+      <th class="center">Probability (5yr)</th>
+      <th class="center">Impact (1–5)</th>
+      <th class="center">Risk Score</th>
+      <th>Trend</th>
+    </tr>
+    <tr>
+      <td>Novel pandemic influenza (H5-type)</td>
+      <td class="center">38%</td>
+      <td class="center">5</td>
+      <td class="center"><strong>19.0</strong></td>
+      <td>↑ Increasing</td>
+    </tr>
+    <tr>
+      <td>Ebola or related haemorrhagic fever re-emergence</td>
+      <td class="center">29%</td>
+      <td class="center">4</td>
+      <td class="center"><strong>11.6</strong></td>
+      <td>→ Stable</td>
+    </tr>
+    <tr>
+      <td>Multi-drug resistant TB (domestic spread)</td>
+      <td class="center">52%</td>
+      <td class="center">3</td>
+      <td class="center"><strong>15.6</strong></td>
+      <td>↑ Increasing</td>
+    </tr>
+    <tr>
+      <td>Novel coronavirus emergence</td>
+      <td class="center">24%</td>
+      <td class="center">5</td>
+      <td class="center"><strong>12.0</strong></td>
+      <td>↑ Increasing</td>
+    </tr>
+    <tr>
+      <td>Zoonotic spillover (novel pathogen)</td>
+      <td class="center">31%</td>
+      <td class="center">4</td>
+      <td class="center"><strong>12.4</strong></td>
+      <td>↑ Increasing</td>
+    </tr>
+    <tr>
+      <td>Bioterrorism — smallpox or anthrax release</td>
+      <td class="center">8%</td>
+      <td class="center">5</td>
+      <td class="center"><strong>4.0</strong></td>
+      <td>→ Stable</td>
+    </tr>
+    <tr>
+      <td>MERS-CoV sustained human-to-human transmission</td>
+      <td class="center">22%</td>
+      <td class="center">4</td>
+      <td class="center"><strong>8.8</strong></td>
+      <td>→ Stable</td>
+    </tr>
+  </table>
+
+  <div class="warning-box">
+    <div class="warn-label">Risk Assessment Note</div>
+    Risk probability estimates are based on expert elicitation methodologies consistent with PHE risk assessment protocols. They should be interpreted as relative rather than absolute probabilities, and are subject to revision as the threat environment evolves. A five-year time horizon is used as standard; risk scores beyond that horizon may be materially different.
+  </div>
+
+  <h2 class="doc-h2">1.3 Strategic Recommendations Overview</h2>
+
+  <p>The Committee's thirty-two formal recommendations are set out in full in Section 10. They are broadly organised under three temporal horizons: short-term actions (0–2 years), medium-term structural reforms (3–7 years), and long-term system redesign (7–15 years). The overarching strategic objective is to bring the Commonwealth's collective pandemic preparedness capacity to a standard capable of managing a Tier 1 outbreak — defined as a novel pathogen with a case fatality rate (CFR) in excess of 1% and an effective reproductive number (R) in excess of 2.0 — without recourse to unplanned emergency legislation.</p>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>9</span>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- COMMONWEALTH HEALTH OVERVIEW -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">2. Commonwealth Health Overview</span>
+  </div>
+
+  <h1 class="doc-h1">2. Commonwealth Health Overview (2016 Baseline)</h1>
+
+  <h2 class="doc-h2">2.1 Population Distribution and Demographics</h2>
+
+  <p>The Commonwealth of Great Britain maintains political and health partnership relationships with 52 member states spanning six continental regions. The total combined population of Commonwealth member states stood at approximately 2.38 billion as at the 2015 census round, representing approximately 32.4% of the global population. The United Kingdom — comprising England, Scotland, Wales, and Northern Ireland — accounts for 65.1 million of this total, or approximately 2.7% of the Commonwealth's combined population.</p>
+
+  <p>Population distribution is highly uneven. South Asia — principally India, Bangladesh, Pakistan, and Sri Lanka — accounts for 1.44 billion persons, or 60.5% of Commonwealth population, concentrated in a relatively small geographic area characterised by high population density, extensive informal settlements, and healthcare systems operating under considerable resource constraint. Sub-Saharan African member states account for a further 512 million persons (21.5%), distributed across diverse ecosystems and healthcare environments ranging from middle-income countries with functioning secondary care networks to fragile states where healthcare delivery is largely dependent on international aid.</p>
+
+  <table class="data-table">
+    <caption>Table 2.1 — Commonwealth Population Distribution by Region (2016 Estimate)</caption>
+    <tr>
+      <th>Region</th>
+      <th class="right">Population (millions)</th>
+      <th class="right">% of Commonwealth</th>
+      <th class="right">Population Density (per km²)</th>
+      <th class="right">Urban Population %</th>
+    </tr>
+    <tr><td>South Asia</td><td class="right">1,440.2</td><td class="right">60.5%</td><td class="right">312</td><td class="right">34.6%</td></tr>
+    <tr><td>Sub-Saharan Africa</td><td class="right">511.7</td><td class="right">21.5%</td><td class="right">45</td><td class="right">38.2%</td></tr>
+    <tr><td>United Kingdom</td><td class="right">65.1</td><td class="right">2.7%</td><td class="right">267</td><td class="right">83.4%</td></tr>
+    <tr><td>South-East Asia &amp; Pacific</td><td class="right">187.4</td><td class="right">7.9%</td><td class="right">89</td><td class="right">47.3%</td></tr>
+    <tr><td>Australia &amp; New Zealand</td><td class="right">29.3</td><td class="right">1.2%</td><td class="right">4</td><td class="right">88.7%</td></tr>
+    <tr><td>Caribbean &amp; Americas</td><td class="right">44.6</td><td class="right">1.9%</td><td class="right">67</td><td class="right">71.2%</td></tr>
+    <tr><td>East Africa</td><td class="right">100.7</td><td class="right">4.2%</td><td class="right">78</td><td class="right">26.4%</td></tr>
+    <tr><td><strong>Total Commonwealth</strong></td><td class="right"><strong>2,379.0</strong></td><td class="right"><strong>100.0%</strong></td><td class="right"><strong>—</strong></td><td class="right"><strong>38.9%</strong></td></tr>
+  </table>
+
+  <p>The demographic composition of the Commonwealth population has significant implications for disease vulnerability. The South Asian region has a notably young population structure, with a median age of 27.4 years — younger cohorts exhibit higher rates of social contact and, depending on the pathogen in question, may carry greater transmission potential. By contrast, the United Kingdom's median age of 40.3 years, combined with an ageing population in which 17.9% of residents are aged 65 or over, suggests elevated vulnerability to pathogens with age-related severity profiles, as was observed with influenza A(H1N1) in 2009 and would likely be replicated with future influenza variants.</p>
+
+  <h2 class="doc-h2">2.2 Healthcare Capacity by Region</h2>
+
+  <p>Healthcare capacity represents perhaps the single most important determinant of the Commonwealth's ability to absorb the impact of a significant disease outbreak. Inadequate capacity — in terms of hospital beds, trained personnel, diagnostic equipment, and pharmaceutical stockpiles — transforms a manageable public health event into a systemic crisis. The Committee examined capacity data across five principal indicators.</p>
+
+  <table class="data-table">
+    <caption>Table 2.2 — Healthcare Capacity Indicators by Commonwealth Region (2016)</caption>
+    <tr>
+      <th>Region</th>
+      <th class="right">Beds / 1,000 pop.</th>
+      <th class="right">Physicians / 10,000 pop.</th>
+      <th class="right">Nurses / 10,000 pop.</th>
+      <th class="right">Health Spend (% GDP)</th>
+      <th class="right">Health Spend (USD/capita)</th>
+    </tr>
+    <tr><td>United Kingdom</td><td class="right">2.83</td><td class="right">27.8</td><td class="right">84.6</td><td class="right">9.1%</td><td class="right">$3,749</td></tr>
+    <tr><td>Australia &amp; NZ</td><td class="right">3.84</td><td class="right">33.2</td><td class="right">112.4</td><td class="right">9.7%</td><td class="right">$4,802</td></tr>
+    <tr><td>Caribbean</td><td class="right">2.04</td><td class="right">18.6</td><td class="right">47.3</td><td class="right">5.8%</td><td class="right">$612</td></tr>
+    <tr><td>South-East Asia</td><td class="right">1.86</td><td class="right">11.4</td><td class="right">32.8</td><td class="right">4.4%</td><td class="right">$298</td></tr>
+    <tr><td>South Asia</td><td class="right">0.73</td><td class="right">7.2</td><td class="right">21.4</td><td class="right">3.8%</td><td class="right">$86</td></tr>
+    <tr><td>East Africa</td><td class="right">1.42</td><td class="right">2.8</td><td class="right">14.7</td><td class="right">4.2%</td><td class="right">$62</td></tr>
+    <tr><td>Sub-Saharan Africa</td><td class="right">0.91</td><td class="right">2.1</td><td class="right">11.2</td><td class="right">5.1%</td><td class="right">$78</td></tr>
+    <tr><td><strong>Commonwealth Average</strong></td><td class="right"><strong>1.24</strong></td><td class="right"><strong>8.9</strong></td><td class="right"><strong>26.7</strong></td><td class="right"><strong>4.6%</strong></td><td class="right"><strong>$214</strong></td></tr>
+  </table>
+
+  <div class="finding-box">
+    <div class="finding-label">Finding — Capacity Disparity</div>
+    The disparity in healthcare capacity between high-income Commonwealth members (principally the United Kingdom and Australia-New Zealand) and low-income members is extreme. The United Kingdom spends approximately 43 times more per capita on healthcare than Sub-Saharan African member states, and maintains nearly three times as many hospital beds per 1,000 population. This disparity is not merely a development concern; it directly determines how quickly a pathogen originating in a low-capacity region will progress to become an international threat requiring Commonwealth-wide response.
+  </div>
+
+  <p>The United Kingdom's NHS presents a more nuanced picture. While aggregate bed numbers are broadly consistent with comparable European health systems, the distribution of intensive care and specialist isolation facilities is less satisfactory. England maintains a total of 4,123 adult intensive care beds (as at November 2015), yielding a ratio of 6.6 ICU beds per 100,000 population. This is substantially below Germany (29.2 per 100,000) and France (16.4 per 100,000), and reflects successive years of rationalisation driven by financial pressures rather than clinical planning.</p>
+
+  <p>High-consequence infectious disease (HCID) specialist units are currently designated at four locations in England: the Royal Free Hospital in London, Royal Victoria Infirmary in Newcastle, the Royal Liverpool and Broadgreen University Hospitals NHS Trust, and the Royal Hallamshire Hospital in Sheffield. The total designated HCID bed capacity across these four sites is 22 beds. The Committee finds this provision to be wholly inadequate in the event that a pathogen requiring HCID-level management spreads beyond the initial imported case scenario.</p>
+
+  <h2 class="doc-h2">2.3 Disease Vulnerability Assessment</h2>
+
+  <p>The vulnerability of any given population to infectious disease is determined by a complex interaction of biological, social, and systemic factors. The Committee's specialist advisers developed a composite vulnerability index (CVI) for each Commonwealth region, incorporating the following components: prevalence of immunosuppressive co-morbidities; nutritional status of the population; population density and average household size; access to safe water and sanitation; vaccine coverage rates; and healthcare system absorptive capacity. The resulting index is expressed on a scale of 0 (minimal vulnerability) to 100 (extreme vulnerability).</p>
+
+  <table class="data-table">
+    <caption>Table 2.3 — Composite Vulnerability Index by Commonwealth Region</caption>
+    <tr>
+      <th>Region</th>
+      <th class="right">CVI Score</th>
+      <th class="right">Risk Category</th>
+      <th>Primary Vulnerability Drivers</th>
+    </tr>
+    <tr><td>Sub-Saharan Africa (West)</td><td class="right">78.4</td><td class="right">Extreme</td><td>HIV prevalence, sanitation, healthcare capacity, nutritional deficit</td></tr>
+    <tr><td>South Asia (urban/peri-urban)</td><td class="right">71.2</td><td class="right">Very High</td><td>Population density, informal settlements, co-morbidities, water access</td></tr>
+    <tr><td>East Africa</td><td class="right">65.8</td><td class="right">Very High</td><td>Malnutrition, low healthcare access, conflict disruption, TB burden</td></tr>
+    <tr><td>South-East Asia</td><td class="right">54.3</td><td class="right">High</td><td>Zoonotic interfaces, dense agriculture, limited HCID capacity</td></tr>
+    <tr><td>Caribbean</td><td class="right">42.6</td><td class="right">Moderate</td><td>Limited island quarantine capacity, tourism-linked exposure, low GDP</td></tr>
+    <tr><td>United Kingdom</td><td class="right">29.1</td><td class="right">Low–Moderate</td><td>Ageing population, NHS capacity limits, travel hub exposure, obesity</td></tr>
+    <tr><td>Australia &amp; New Zealand</td><td class="right">21.7</td><td class="right">Low</td><td>Geographic isolation offset by high travel volume; ageing demographics</td></tr>
+  </table>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>12</span>
+  </div>
+</div>
+
+<!-- THREAT LANDSCAPE PAGE -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">3. Threat Landscape Analysis</span>
+  </div>
+
+  <h1 class="doc-h1">3. Threat Landscape Analysis</h1>
+
+  <h2 class="doc-h2">3.1 Viral Pathogens</h2>
+
+  <h3 class="doc-h3">3.1.1 Pandemic Influenza</h3>
+  <p>Pandemic influenza remains, in the assessment of the Committee and its specialist advisers, the single greatest biological threat to the Commonwealth in the near-to-medium term. The influenza A virus is uniquely adapted to rapid evolutionary change through two mechanisms: antigenic drift (the gradual accumulation of point mutations in surface proteins) and antigenic shift (the more dramatic reassortment of genomic segments, typically occurring when two strains infect the same host cell simultaneously). It is antigenic shift which carries the greatest pandemic potential, since it can produce a wholly novel strain against which existing population immunity is negligible.</p>
+
+  <p>The influenza A subtypes currently regarded as presenting the most significant pandemic risk are H5N1 and H7N9. H5N1 avian influenza has circulated in poultry populations across Asia and Africa since the late 1990s. As at December 2015, it had caused 844 confirmed human cases with a case fatality rate of 53% — a fatality rate which, if maintained following the mutations necessary to enable sustained human-to-human transmission, would represent a catastrophe without modern precedent. H7N9, detected in humans in China since 2013, had caused 681 confirmed human cases by the time of reporting, with a CFR of approximately 38%. The Committee received evidence from Dr. Helena Forsythe of the Medical Research Council indicating that seroprevalence studies suggest actual infections are substantially underreported, potentially by a factor of three to five.</p>
+
+  <div class="col-2">
+    <div>
+      <h4 class="doc-h4">H5N1 — Key Parameters (2016)</h4>
+      <table class="data-table">
+        <tr><th>Parameter</th><th>Value</th></tr>
+        <tr><td>Confirmed human cases</td><td>844</td></tr>
+        <tr><td>Deaths</td><td>449</td></tr>
+        <tr><td>CFR (observed)</td><td>53.2%</td></tr>
+        <tr><td>Current R (sustained HtH)</td><td>&lt;1.0</td></tr>
+        <tr><td>Pandemic potential (PHE)</td><td>HIGH</td></tr>
+      </table>
+    </div>
+    <div>
+      <h4 class="doc-h4">H7N9 — Key Parameters (2016)</h4>
+      <table class="data-table">
+        <tr><th>Parameter</th><th>Value</th></tr>
+        <tr><td>Confirmed human cases</td><td>681</td></tr>
+        <tr><td>Deaths</td><td>258</td></tr>
+        <tr><td>CFR (observed)</td><td>37.9%</td></tr>
+        <tr><td>Current R (sustained HtH)</td><td>&lt;1.0</td></tr>
+        <tr><td>Pandemic potential (PHE)</td><td>HIGH</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <p>The pandemic of 2009 caused by influenza A(H1N1) — commonly referred to as 'swine flu' — provides a recent reference point for Commonwealth response capacity. That pandemic infected an estimated 700–1,400 million persons globally and caused between 151,700 and 575,400 deaths in its first year, a lower CFR than seasonal influenza but a far wider global reach owing to the novel strain's escape from pre-existing immunity. The Committee notes that the 2009 pandemic was, by the standards of historical pandemics and the threat scenarios modelled for this inquiry, a mild event. The 1918 influenza pandemic — itself an H1N1 strain — infected an estimated 500 million persons and caused between 50 and 100 million deaths. Were a pathogen of comparable transmissibility and virulence to emerge today, global and Commonwealth casualties would be determined almost entirely by the speed and effectiveness of response.</p>
+
+  <h3 class="doc-h3">3.1.2 Viral Haemorrhagic Fevers</h3>
+  <p>Viral haemorrhagic fevers (VHFs), including Ebola virus disease (EVD), Marburg virus disease, Lassa fever, Crimean-Congo haemorrhagic fever (CCHF), and Rift Valley fever, present a qualitatively different threat profile from pandemic influenza. While these pathogens are generally characterised by lower transmissibility — most require direct contact with bodily fluids for person-to-person transmission — their clinical severity is substantially greater, with CFRs ranging from 20% (Lassa, with treatment) to 90% (Ebola, in the absence of supportive care during the 2014–16 West African epidemic).</p>
+
+  <p>The 2014–16 West African Ebola epidemic, which the Committee examines in detail in the case study section of this report (Section 6.1), represented the largest EVD outbreak in history. The epidemic's scale was determined by three compounding factors: delayed international recognition of the outbreak's severity; fragile health systems incapable of isolating and treating large numbers of patients simultaneously; and a breakdown of community trust in healthcare institutions that led to patients presenting late and healthcare workers becoming vectors. The Committee is concerned that each of these factors remains present — and, in some respects, has worsened — in the period since the epidemic's containment.</p>
+
+  <h3 class="doc-h3">3.1.3 Coronaviruses</h3>
+  <p>The coronavirus family has demonstrated its capacity to generate novel human pathogens of significant public health concern on two previous occasions relevant to this inquiry: Severe Acute Respiratory Syndrome (SARS-CoV) in 2002–03, and Middle East Respiratory Syndrome (MERS-CoV), which has circulated persistently in the Arabian Peninsula since 2012. SARS caused 8,096 cases in 26 countries before being contained through aggressive public health measures in the absence of specific treatment or vaccine; MERS, as at March 2016, has caused 1,634 laboratory-confirmed cases with 587 deaths, a CFR of 35.9%.</p>
+
+  <div class="finding-box">
+    <div class="finding-label">Finding — Coronavirus Threat</div>
+    The Committee finds that the coronavirus family represents a credible and underappreciated pandemic risk. The zoonotic reservoir for novel coronaviruses is extensive — bats serve as the natural host for a wide range of genetically diverse coronaviruses, with intermediate hosts including camels (MERS-CoV) and civet cats (SARS-CoV) facilitating spillover to humans. The conditions for further spillover events have not materially changed since 2003, and the Committee notes with concern that global preparedness for a coronavirus pandemic has received substantially less research investment than influenza preparedness, despite the demonstrated potential of coronaviruses to cause severe respiratory disease and high mortality.
+  </div>
+
+  <h2 class="doc-h2">3.2 Bacterial Threats</h2>
+
+  <h3 class="doc-h3">3.2.1 Antimicrobial Resistance</h3>
+  <p>Antimicrobial resistance (AMR) represents, in the view of this Committee, a slow-onset pandemic which is already underway. The Review on Antimicrobial Resistance chaired by Lord Jim O'Neill, commissioned by the Prime Minister and published in May 2016, estimates that drug-resistant infections currently cause approximately 700,000 deaths per year globally, and projects this figure will rise to 10 million per year by 2050 if current trends are not reversed. The Committee endorses these findings and notes that AMR directly undermines the Commonwealth's capacity to respond to other infectious disease threats: when patients presenting with bacterial co-infections secondary to viral illness cannot be treated with standard antibiotics, the mortality burden of pandemic influenza, for example, is substantially amplified.</p>
+
+  <p>Particular concern attaches to the following resistant pathogens, each of which has been identified by PHE as presenting a significant risk within the Commonwealth in the next decade:</p>
+  <ul>
+    <li><strong>Carbapenem-resistant Enterobacteriaceae (CRE)</strong> — including New Delhi metallo-beta-lactamase (NDL-1) producing strains, which have spread globally from South Asian origins since 2009;</li>
+    <li><strong>Extensively drug-resistant tuberculosis (XDR-TB)</strong> — resistant to the two most powerful first-line drugs and at least two second-line agents, with 9.6% of multidrug-resistant TB cases in some Commonwealth regions meeting this definition;</li>
+    <li><strong>Drug-resistant gonorrhoea</strong> — including strains with reduced susceptibility to azithromycin and ceftriaxone, reported across all Commonwealth regions, with treatment failure documented in 18 countries;</li>
+    <li><strong>Methicillin-resistant Staphylococcus aureus (MRSA)</strong> — community-acquired strains increasingly prevalent beyond hospital settings, particularly in overcrowded urban environments.</li>
+  </ul>
+
+  <h3 class="doc-h3">3.2.2 Cholera and Waterborne Bacterial Disease</h3>
+  <p>Cholera, caused by Vibrio cholerae, continues to circulate endemically across much of the Commonwealth's lower-income membership, particularly in South Asia and Sub-Saharan Africa. The seventh pandemic, caused by the El Tor biotype, has been ongoing since 1961 and continues to cause an estimated 1.3–4 million cases annually with 21,000–143,000 deaths. In Commonwealth member states, cholera represents a persistent background burden which would be dramatically amplified by any event — natural disaster, civil conflict, or healthcare system collapse — which disrupted water and sanitation infrastructure.</p>
+
+  <h2 class="doc-h2">3.3 Zoonotic Spillover Risk</h2>
+
+  <p>Zoonotic diseases — those which originate in animal reservoirs before crossing to human hosts — account for approximately 60% of all known infectious diseases and an estimated 75% of emerging pathogens. The conditions which facilitate zoonotic spillover are, in general, intensifying across the Commonwealth's geographic range: deforestation is bringing human populations into closer contact with wildlife reservoirs; the intensification of livestock agriculture is creating dense populations of immunologically homogeneous animals susceptible to rapid pathogen amplification; urbanisation is concentrating previously scattered rural populations into environments where transmission chains can sustain themselves far more readily; and climate change is expanding the geographic range of vector species, including Aedes mosquitoes (which transmit dengue, Zika, chikungunya, and yellow fever) and Anopheles mosquitoes (malaria).</p>
+
+  <table class="data-table">
+    <caption>Table 3.1 — Key Zoonotic Disease Burden in Commonwealth Member States (2015)</caption>
+    <tr>
+      <th>Disease</th>
+      <th>Reservoir</th>
+      <th class="right">Commonwealth Cases (est.)</th>
+      <th class="right">Deaths (est.)</th>
+      <th>Risk Trajectory</th>
+    </tr>
+    <tr><td>Malaria</td><td>Anopheles (vector)</td><td class="right">185,400,000</td><td class="right">395,000</td><td>↓ Slowly declining</td></tr>
+    <tr><td>Dengue Fever</td><td>Aedes (vector)</td><td class="right">42,600,000</td><td class="right">22,400</td><td>↑ Increasing</td></tr>
+    <tr><td>Rabies</td><td>Dogs, bats</td><td class="right">41,000</td><td class="right">38,400</td><td>→ Stable</td></tr>
+    <tr><td>H5N1 Avian Influenza</td><td>Poultry, wild birds</td><td class="right">844</td><td class="right">449</td><td>↑ Increasing</td></tr>
+    <tr><td>MERS-CoV</td><td>Dromedary camels</td><td class="right">1,634</td><td class="right">587</td><td>↑ Increasing</td></tr>
+    <tr><td>Nipah Virus</td><td>Fruit bats</td><td class="right">~200/yr</td><td class="right">~150/yr</td><td>↑ Increasing</td></tr>
+    <tr><td>Lassa Fever</td><td>Mastomys rodents</td><td class="right">~300,000/yr</td><td class="right">~5,000/yr</td><td>→ Stable</td></tr>
+  </table>
+
+  <h2 class="doc-h2">3.4 Risk Probability Modelling</h2>
+
+  <p>The Committee's specialist advisers constructed a risk probability model drawing on epidemiological data, expert elicitation, and historical outbreak frequency data. The model estimates the probability of a disease event meeting specified severity thresholds within given time horizons. The following table presents headline outputs from the model.</p>
+
+  <table class="data-table">
+    <caption>Table 3.2 — Risk Probability Estimates by Scenario Category</caption>
+    <tr>
+      <th>Scenario Category</th>
+      <th class="center">P (1yr)</th>
+      <th class="center">P (5yr)</th>
+      <th class="center">P (10yr)</th>
+      <th class="center">P (25yr)</th>
+    </tr>
+    <tr><td>Novel influenza pandemic (CFR &gt;0.5%)</td><td class="center">4.2%</td><td class="center">19.7%</td><td class="center">35.8%</td><td class="center">68.4%</td></tr>
+    <tr><td>Novel influenza pandemic (CFR &gt;2%)</td><td class="center">1.8%</td><td class="center">8.6%</td><td class="center">16.3%</td><td class="center">34.2%</td></tr>
+    <tr><td>Major VHF outbreak (UK-imported)</td><td class="center">6.8%</td><td class="center">29.1%</td><td class="center">48.7%</td><td class="center">79.4%</td></tr>
+    <tr><td>Sustained MERS-CoV HtH transmission</td><td class="center">3.4%</td><td class="center">15.8%</td><td class="center">28.6%</td><td class="center">55.7%</td></tr>
+    <tr><td>Novel coronavirus with pandemic potential</td><td class="center">2.1%</td><td class="center">9.8%</td><td class="center">18.2%</td><td class="center">38.6%</td></tr>
+    <tr><td>AMR-driven mortality crisis (10k+ UK deaths/yr)</td><td class="center">2.8%</td><td class="center">13.2%</td><td class="center">24.7%</td><td class="center">52.1%</td></tr>
+    <tr><td>Multi-region simultaneous outbreak (&gt;3 Commonwealth states)</td><td class="center">8.4%</td><td class="center">34.6%</td><td class="center">57.2%</td><td class="center">83.7%</td></tr>
+  </table>
+
+  <div class="warning-box">
+    <div class="warn-label">Important Note on Probability Estimates</div>
+    These probability estimates are derived from expert elicitation and should not be treated as precise predictions. They represent the Committee's best assessment of relative risk based on available evidence. Independent modelling by the London School of Hygiene and Tropical Medicine, submitted as written evidence, broadly corroborates these estimates within a margin of ±5 percentage points for most categories.
+  </div>
+
+  <h2 class="doc-h2">3.5 Geographic Hotspots</h2>
+
+  <p>The Committee's threat analysis identifies seven geographic regions of particular concern as potential origination points or amplification zones for disease outbreaks affecting the Commonwealth. Each hotspot is characterised by a combination of ecological, demographic, and health systems factors that elevate spillover risk and/or hinder early detection.</p>
+
+  <p><strong>Hotspot 1 — West Africa (Guinea-Sierra Leone-Liberia corridor):</strong> The recent Ebola epidemic demonstrated the catastrophic consequences of delayed detection in a region with fragile health systems, poor surveillance infrastructure, and extensive cross-border population movement. The conditions which enabled the 2014–16 epidemic have not been resolved.</p>
+
+  <p><strong>Hotspot 2 — South China / South-East Asia:</strong> The densely populated agricultural belt of southern China and South-East Asia, where intensive poultry farming creates frequent opportunities for influenza reassortment, represents the most consistently identified global source of novel pandemic influenza strains. H5N1 and H7N9 are circulating endemically in this region.</p>
+
+  <p><strong>Hotspot 3 — South Asian Megacities:</strong> Mumbai, Dhaka, Karachi, and Kolkata each contain populations of between 10 and 20 million persons in conditions of extreme crowding. The combination of high contact rates, limited healthcare access, and poor sanitation creates ideal conditions for explosive outbreak growth and sustained transmission of respiratory and enteric pathogens.</p>
+
+  <p><strong>Hotspot 4 — Arabian Peninsula:</strong> The persistence of MERS-CoV in dromedary camel populations across Saudi Arabia and surrounding states, combined with the annual gathering of up to 2 million pilgrims for Hajj from over 180 countries, creates a recurring mechanism for international disease dissemination.</p>
+
+  <p><strong>Hotspot 5 — Central Africa (Congo Basin):</strong> The Congo Basin represents the most extensive tropical forest ecosystem on Earth and harbours reservoirs for Ebola, Marburg, and numerous other undescribed pathogens. Increasing pressure on forest margins from mining, logging, and agricultural expansion is increasing human exposure to these reservoirs.</p>
+
+  <p><strong>Hotspot 6 — South Asia Rural-Urban Interface:</strong> The rapid and largely unplanned urbanisation occurring across Bangladesh, India, and Pakistan is creating peri-urban settlements — in some cases housing hundreds of thousands of persons — where infrastructure lags dramatically behind population growth and where disease can take root undetected by healthcare systems oriented toward established urban centres.</p>
+
+  <p><strong>Hotspot 7 — United Kingdom as Transit Hub:</strong> London Heathrow, Gatwick, Manchester, and Edinburgh airports collectively handle over 160 million passengers annually. The United Kingdom's position as a global transit hub means it is likely to be among the earliest destinations reached by a novel pathogen originating anywhere on the globe. This is a structural exposure which cannot be eliminated without unacceptable economic and social cost, but which must be anticipated in surveillance and port health systems.</p>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>18</span>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- SIMULATION & MODELLING -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">4. Simulation &amp; Modelling Frameworks</span>
+  </div>
+
+  <h1 class="doc-h1">4. Simulation and Modelling Frameworks</h1>
+
+  <h2 class="doc-h2">4.1 Methodology and Approach</h2>
+
+  <p>The Committee commissioned bespoke epidemiological modelling from the MRC Centre for Outbreak Analysis and Modelling at Imperial College London, supplemented by peer review from the Wellcome Trust Centre for Human Genetics and independent validation by Public Health England's Modelling and Economics Unit. The modelling framework employed a stochastic, age-structured compartmental model (SEIR variant) calibrated to Commonwealth demographic and healthcare data, with parameters drawn from historical outbreak data and adjusted for current conditions.</p>
+
+  <p>The model divides the population into four primary compartments: <strong>Susceptible (S)</strong> — individuals with no prior immunity; <strong>Exposed (E)</strong> — individuals infected but not yet infectious; <strong>Infectious (I)</strong> — individuals capable of transmitting the pathogen; and <strong>Removed (R)</strong> — individuals who have either recovered and achieved immunity or died. Additional sub-compartments track hospitalisation, ICU admission, and mortality separately.</p>
+
+  <p>Three scenarios were modelled, representing a structured range of outbreak severity from moderate to catastrophic. Each scenario specifies a unique combination of pathogen characteristics (transmissibility, incubation period, severity profile) and response parameters (intervention timing, coverage, and effectiveness). The scenarios are not predictions; they are structured explorations of the system's behaviour under specified conditions, designed to identify vulnerabilities and inform preparedness planning.</p>
+
+  <table class="data-table">
+    <caption>Table 4.1 — Modelling Scenario Parameter Summary</caption>
+    <tr>
+      <th>Parameter</th>
+      <th class="center">Scenario A<br>(Moderate)</th>
+      <th class="center">Scenario B<br>(Severe Pandemic)</th>
+      <th class="center">Scenario C<br>(Multi-Region Collapse)</th>
+    </tr>
+    <tr><td>Basic Reproduction Number (R₀)</td><td class="center">1.4–1.8</td><td class="center">2.4–3.2</td><td class="center">3.0–4.2</td></tr>
+    <tr><td>Case Fatality Rate (CFR)</td><td class="center">0.3–0.8%</td><td class="center">1.5–3.5%</td><td class="center">4.0–8.0%</td></tr>
+    <tr><td>Incubation Period (days)</td><td class="center">3–5</td><td class="center">2–6</td><td class="center">4–10</td></tr>
+    <tr><td>Infectious Period (days)</td><td class="center">5–7</td><td class="center">4–9</td><td class="center">6–14</td></tr>
+    <tr><td>Vaccine Available (Day)</td><td class="center">Day 180</td><td class="center">Day 365+</td><td class="center">None modelled</td></tr>
+    <tr><td>Intervention (non-pharmaceutical)</td><td class="center">Moderate</td><td class="center">Strong</td><td class="center">Severely limited</td></tr>
+    <tr><td>Time to Peak Incidence (days)</td><td class="center">60–90</td><td class="center">90–150</td><td class="center">120–210</td></tr>
+    <tr><td>Modelled Population (UK)</td><td class="center">65.1m</td><td class="center">65.1m</td><td class="center">65.1m (plus spillover)</td></tr>
+  </table>
+
+  <h2 class="doc-h2">4.2 Scenario A — Moderate Outbreak</h2>
+
+  <p>Scenario A models the introduction of a novel respiratory pathogen with characteristics broadly comparable to influenza A(H1N1) 2009, but without pre-existing population immunity. The pathogen enters the United Kingdom via an airport hub, is identified by port health authorities after 6–8 days of undetected community transmission, and triggers the National Pandemic Flu Response Plan at Tier 2 level on Day 14.</p>
+
+  <h3 class="doc-h3">Scenario A — Projected Infection Trajectory (England)</h3>
+  <div class="curve-chart">
+    <div style="font-weight:700; font-size:9pt; color:var(--green); margin-bottom:3mm;">Weekly New Infections (thousands) — England, Scenario A</div>
+    <div class="curve-bar-row"><span class="curve-label">Week 1</span><div class="curve-bar amber" style="width:8px"></div><span class="curve-val">~50</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Week 2</span><div class="curve-bar amber" style="width:20px"></div><span class="curve-val">~140</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Week 3</span><div class="curve-bar amber" style="width:42px"></div><span class="curve-val">~300</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Week 4</span><div class="curve-bar orange" style="width:82px"></div><span class="curve-val">~580</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Week 6</span><div class="curve-bar orange" style="width:180px"></div><span class="curve-val">~1,280</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Week 8</span><div class="curve-bar orange" style="width:270px"></div><span class="curve-val">~1,920</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Week 10 (peak)</span><div class="curve-bar red" style="width:340px"></div><span class="curve-val">~2,410</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Week 14</span><div class="curve-bar orange" style="width:210px"></div><span class="curve-val">~1,490</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Week 18</span><div class="curve-bar amber" style="width:110px"></div><span class="curve-val">~780</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Week 24</span><div class="curve-bar" style="width:35px"></div><span class="curve-val">~250</span></div>
+    <div style="font-size:8pt; color:var(--text-light); margin-top:2mm; font-style:italic;">Note: Values represent modelled projections; 95% confidence intervals omitted for clarity. Bar widths are proportional to infection volumes.</div>
+  </div>
+
+  <h3 class="doc-h3">Scenario A — Key Outcomes (England)</h3>
+  <div class="stat-grid">
+    <div class="stat-card">
+      <div class="stat-number">8.4m</div>
+      <div class="stat-label">Total infections (projected)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">42,000</div>
+      <div class="stat-label">Hospitalisations (projected)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">~28,400</div>
+      <div class="stat-label">Deaths (CFR 0.5% scenario)</div>
+    </div>
+  </div>
+
+  <p>Under Scenario A, the modelling indicates that NHS acute capacity would be stressed but not overwhelmed, provided that non-pharmaceutical interventions (NPIs) — including school closures, public event cancellation, and advice to self-isolate — were implemented promptly at Tier 3 activation (Day 21). The antiviral stockpile would be sufficient to treat the estimated 1.8 million persons meeting clinical criteria for treatment in this scenario. The principal challenge under Scenario A is logistical: distributing antivirals through a network of designated dispensing nodes, managing worried-well demand, and maintaining public confidence.</p>
+
+  <h2 class="doc-h2">4.3 Scenario B — Severe Pandemic</h2>
+
+  <p>Scenario B models the introduction of a novel pathogen with characteristics substantially more severe than Scenario A, broadly comparable in transmissibility to the 1957 Asian influenza pandemic but with a higher CFR reflective of elevated virulence in a naïve population. The pathogen is assumed to exhibit partial immune escape from seasonal influenza vaccination. The model assumes first detection in the United Kingdom occurs on Day 12, by which time an estimated 4,200–6,800 persons are already infected within England.</p>
+
+  <div class="col-2">
+    <div>
+      <h3 class="doc-h3">Scenario B — Infection Trajectory</h3>
+      <div class="curve-chart" style="padding: 3mm;">
+        <div class="curve-bar-row"><span class="curve-label">Week 2</span><div class="curve-bar amber" style="width:12px"></div><span class="curve-val">~400</span></div>
+        <div class="curve-bar-row"><span class="curve-label">Week 4</span><div class="curve-bar orange" style="width:45px"></div><span class="curve-val">~1,500</span></div>
+        <div class="curve-bar-row"><span class="curve-label">Week 6</span><div class="curve-bar orange" style="width:110px"></div><span class="curve-val">~3,700</span></div>
+        <div class="curve-bar-row"><span class="curve-label">Week 8</span><div class="curve-bar red" style="width:200px"></div><span class="curve-val">~6,700</span></div>
+        <div class="curve-bar-row"><span class="curve-label">Week 12</span><div class="curve-bar red" style="width:320px"></div><span class="curve-val">~10,700</span></div>
+        <div class="curve-bar-row"><span class="curve-label">Week 16 (pk)</span><div class="curve-bar red" style="width:370px"></div><span class="curve-val">~12,400</span></div>
+        <div class="curve-bar-row"><span class="curve-label">Week 22</span><div class="curve-bar red" style="width:240px"></div><span class="curve-val">~8,000</span></div>
+        <div class="curve-bar-row"><span class="curve-label">Week 30</span><div class="curve-bar orange" style="width:120px"></div><span class="curve-val">~4,000</span></div>
+        <div class="curve-bar-row"><span class="curve-label">Week 40</span><div class="curve-bar" style="width:40px"></div><span class="curve-val">~1,300</span></div>
+      </div>
+    </div>
+    <div>
+      <h3 class="doc-h3">Scenario B — Key Outcomes</h3>
+      <table class="data-table" style="margin-top:0;">
+        <tr><th>Metric</th><th>Best Case</th><th>Worst Case</th></tr>
+        <tr><td>Total infections</td><td>18.4m</td><td>31.6m</td></tr>
+        <tr><td>Hospitalisations</td><td>460,000</td><td>790,000</td></tr>
+        <tr><td>ICU admissions</td><td>62,000</td><td>108,000</td></tr>
+        <tr><td>Deaths (England)</td><td>210,000</td><td>480,000</td></tr>
+        <tr><td>ICU beds available</td><td colspan="2">4,123 (baseline)</td></tr>
+        <tr><td>Capacity shortfall</td><td>~×15</td><td>~×26</td></tr>
+        <tr><td>Days to peak</td><td>112</td><td>156</td></tr>
+        <tr><td>Antiviral depletion</td><td>Day 41</td><td>Day 28</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="warning-box">
+    <div class="warn-label">Critical Finding — Scenario B</div>
+    The Committee finds that under Scenario B parameters, the NHS would face an effective collapse of critical care capacity within 28–41 days of widespread community transmission. Antiviral stockpiles would be exhausted before the epidemic peak. Military field hospitals, if deployed at maximum available capacity within 72 hours, could add approximately 8,000–12,000 additional beds — insufficient to close the gap by an order of magnitude. Ethical frameworks for the allocation of scarce critical care resources would need to be activated. The Committee is not satisfied that any such framework has been adequately developed, consulted upon, or communicated to the clinical community.
+  </div>
+
+  <h2 class="doc-h2">4.4 Scenario C — Multi-Region Collapse</h2>
+
+  <p>Scenario C represents the Committee's most severe modelled outcome: the near-simultaneous emergence and sustained transmission of a high-virulence pathogen across multiple Commonwealth regions, driven by a combination of poor initial detection, rapid international spread via air travel, and the collapse of healthcare systems in low-capacity member states creating uncontrolled amplification reservoirs.</p>
+
+  <p>This scenario does not require the pathogen to be uniquely lethal by historical standards. A pathogen with an R₀ of 3.5–4.2 and a CFR of 4–8% — parameters that are entirely within historical precedent — would, under conditions of inadequate response, produce the outcomes modelled below. The 1918 influenza pandemic exhibited broadly comparable parameters in its second wave.</p>
+
+  <table class="data-table">
+    <caption>Table 4.2 — Scenario C Projected Outcomes by Commonwealth Region (180-day period)</caption>
+    <tr>
+      <th>Region</th>
+      <th class="right">Pop. Exposed</th>
+      <th class="right">Infections (millions)</th>
+      <th class="right">Deaths (thousands)</th>
+      <th class="right">Healthcare collapse</th>
+    </tr>
+    <tr><td>United Kingdom</td><td class="right">62%</td><td class="right">40.4</td><td class="right">1,620–3,230</td><td class="right">Day 22–35</td></tr>
+    <tr><td>South Asia</td><td class="right">54%</td><td class="right">777.6</td><td class="right">31,100–62,200</td><td class="right">Day 14–21</td></tr>
+    <tr><td>Sub-Saharan Africa</td><td class="right">48%</td><td class="right">245.6</td><td class="right">19,600–39,300</td><td class="right">Day 10–18</td></tr>
+    <tr><td>East Africa</td><td class="right">51%</td><td class="right">51.4</td><td class="right">4,110–8,220</td><td class="right">Day 12–20</td></tr>
+    <tr><td>South-East Asia</td><td class="right">45%</td><td class="right">84.3</td><td class="right">3,370–6,740</td><td class="right">Day 18–28</td></tr>
+    <tr><td>Australia &amp; NZ</td><td class="right">38%</td><td class="right">11.1</td><td class="right">222–444</td><td class="right">Day 35–50</td></tr>
+    <tr><td>Caribbean</td><td class="right">47%</td><td class="right">21.0</td><td class="right">840–1,680</td><td class="right">Day 20–32</td></tr>
+    <tr><td><strong>Commonwealth Total</strong></td><td class="right"><strong>~52%</strong></td><td class="right"><strong>~1,236</strong></td><td class="right"><strong>60,900–122,000</strong></td><td class="right"><strong>—</strong></td></tr>
+  </table>
+
+  <div class="pull-quote">
+    "Under Scenario C, the Commonwealth would face a public health emergency of historic proportions. The modelling suggests that between 61 million and 122 million deaths could occur across Commonwealth member states within a 180-day period — a casualty scale not witnessed since the 1918 pandemic."
+  </div>
+
+  <p>The Committee emphasises that Scenario C is not presented as a likely outcome, nor as a prediction. It represents an upper-bound scenario designed to test the limits of the system and identify the points at which current preparedness architecture fails completely. The analysis reveals that those failure points are reached at a far lower level of outbreak severity than the Committee considers acceptable.</p>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>25</span>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- RESPONSE CAPABILITY ASSESSMENT -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">5. Response Capability Assessment</span>
+  </div>
+
+  <h1 class="doc-h1">5. Response Capability Assessment</h1>
+
+  <h2 class="doc-h2">5.1 NHS Preparedness</h2>
+
+  <p>The National Health Service constitutes the primary institutional mechanism for the detection, treatment, and management of infectious disease within the United Kingdom. The Committee's assessment of NHS preparedness examines capacity across four functional dimensions: detection and surveillance; treatment capacity; communication and public information; and organisational resilience under sustained pressure.</p>
+
+  <h3 class="doc-h3">5.1.1 Detection and Surveillance</h3>
+  <p>The NHS contributes to disease surveillance through a network of systems managed principally by Public Health England (PHE). The principal systems relevant to outbreak detection are: the Primary Care Sentinel Surveillance System (PCSS), through which General Practitioners submit weekly reports of specified conditions; the Second Generation Surveillance System (SGSS), which aggregates laboratory-confirmed diagnoses of notifiable diseases; the syndromic surveillance network, which analyses real-time data from NHS Direct (now NHS 111) calls, A&E attendances, and ambulance dispatches; and the Rare and Imported Pathogens Laboratory (RIPL) at Porton Down, which provides definitive diagnostic testing for HCID.</p>
+
+  <p>Oral evidence from the Chief Executive of Public Health England described the surveillance architecture as "broadly fit for purpose for detecting known pathogens at typical levels of incidence." The Committee notes, however, that this description implicitly excludes precisely the scenarios which most concern us: novel pathogens, for which no specific diagnostic assay exists; and established pathogens at atypical — i.e. epidemic — incidence levels, where the reporting burden itself becomes an obstacle to timely situational awareness. The Committee heard evidence from GP practices in Manchester and Leeds that, during the 2009 influenza pandemic, reporting compliance fell to approximately 60% of baseline levels as clinical staff prioritised patient care over administrative returns — a rational response to immediate pressure, but one which degraded the national surveillance picture at the moment it was most needed.</p>
+
+  <div class="finding-box">
+    <div class="finding-label">Finding — Surveillance Gap</div>
+    The current surveillance architecture contains a structural weakness in its dependence on the active participation of clinical staff under pressure. The Committee recommends that PHE commission an independent review of automated, passive surveillance options — including electronic health record linkage, wastewater epidemiology, and wearable biosensor integration — with a view to reducing reliance on voluntary reporting during periods of high clinical demand.
+  </div>
+
+  <h3 class="doc-h3">5.1.2 Treatment Capacity and Surge Planning</h3>
+  <p>NHS England maintains an Emergency Preparedness, Resilience, and Response (EPRR) framework which establishes expectations for trusts in terms of surge capacity planning. Under this framework, trusts are required to demonstrate the ability to increase inpatient capacity by a minimum of 15% above baseline within 12 hours, and a further 10% within 48 hours. These targets — a total 25% surge capacity over 48 hours — are routinely demonstrated in exercise conditions.</p>
+
+  <p>The Committee's concern is that these targets were designed for localised or short-duration surge events — a major incident, a severe winter, a localised outbreak — not for a sustained national pandemic lasting weeks or months. The modelling presented in Section 4 indicates that a severe pandemic would require sustained capacity increases of 200–400% over baseline, maintained for periods of 30–180 days. No trust-level or system-level plan reviewed by the Committee addresses this scenario credibly.</p>
+
+  <table class="data-table">
+    <caption>Table 5.1 — NHS Acute Care Capacity and Surge Parameters (England, 2016)</caption>
+    <tr>
+      <th>Metric</th>
+      <th class="right">Baseline</th>
+      <th class="right">15% Surge (12h)</th>
+      <th class="right">25% Surge (48h)</th>
+      <th class="right">Scenario B Peak Need</th>
+    </tr>
+    <tr><td>General &amp; Acute Beds</td><td class="right">100,432</td><td class="right">115,497</td><td class="right">125,540</td><td class="right">~380,000</td></tr>
+    <tr><td>Critical Care Beds</td><td class="right">4,123</td><td class="right">4,741</td><td class="right">5,154</td><td class="right">~85,000</td></tr>
+    <tr><td>Isolation Rooms (negative pressure)</td><td class="right">1,247</td><td class="right">—</td><td class="right">—</td><td class="right">~40,000+</td></tr>
+    <tr><td>HCID Designated Beds</td><td class="right">22</td><td class="right">—</td><td class="right">—</td><td class="right">~10,000</td></tr>
+    <tr><td>Ventilators (available)</td><td class="right">8,216</td><td class="right">—</td><td class="right">—</td><td class="right">~62,000</td></tr>
+  </table>
+
+  <h3 class="doc-h3">5.1.3 Workforce Resilience</h3>
+  <p>The NHS workforce — approximately 1.3 million staff in England — represents both the system's greatest asset and, under pandemic conditions, its most critical point of vulnerability. During an outbreak of a novel respiratory pathogen, healthcare workers face elevated occupational exposure risk, personal anxiety, family responsibilities, and the emotional burden of managing exceptionally high patient mortality. The 2014–16 Ebola epidemic demonstrated that healthcare worker infection was not merely an occupational health matter but a direct constraint on response capacity: when healthcare workers died or were isolated, the effective workforce shrank at precisely the moment demand was highest.</p>
+
+  <p>PHE modelling, shared with the Committee in confidence, projects that under a Scenario B outbreak with a healthcare worker infection rate of 5–8% (below the rates seen among Ebola-treating healthcare workers in West Africa), the NHS would lose between 65,000 and 104,000 staff to illness, quarantine, or voluntary absence over a 90-day period. The Committee considers this projection alarming and finds that existing workforce resilience plans do not adequately account for attrition of this scale.</p>
+
+  <h2 class="doc-h2">5.2 Commonwealth Partner Health Systems</h2>
+
+  <p>The readiness of Commonwealth partner states to detect and respond to outbreaks is an integral component of the Commonwealth's collective defence against pandemic risk. An outbreak that is not detected promptly in a low-capacity member state will not remain localised to that state; the evidence consistently demonstrates that delays in detection translate directly into broader geographic spread and deeper entrenchment of transmission chains.</p>
+
+  <p>The Committee assessed partner state preparedness using three proxy indicators: the Joint External Evaluation (JEE) scores conducted under the International Health Regulations (2005) framework, where available; the Global Health Security Index rankings published by the Johns Hopkins Bloomberg School of Public Health; and the Committee's own assessment based on written and oral evidence from health ministers and officials of member states.</p>
+
+  <table class="data-table">
+    <caption>Table 5.2 — Selected Commonwealth Partner State Preparedness Assessment (2016)</caption>
+    <tr>
+      <th>Member State</th>
+      <th class="center">GHS Index Score (/100)</th>
+      <th class="center">IHR Core Capacity Score (/100)</th>
+      <th class="center">Preparedness Category</th>
+      <th>Principal Gap</th>
+    </tr>
+    <tr><td>Australia</td><td class="center">82.4</td><td class="center">88.2</td><td class="center">Strong</td><td>Geographic isolation; limited regional coordination</td></tr>
+    <tr><td>Canada</td><td class="center">79.8</td><td class="center">84.6</td><td class="center">Strong</td><td>Provincial fragmentation of health authority</td></tr>
+    <tr><td>India</td><td class="center">46.2</td><td class="center">51.3</td><td class="center">Moderate</td><td>Regional disparities; urban-rural surveillance gap</td></tr>
+    <tr><td>South Africa</td><td class="center">48.7</td><td class="center">53.8</td><td class="center">Moderate</td><td>HIV burden; healthcare facility access in rural areas</td></tr>
+    <tr><td>Nigeria</td><td class="center">34.6</td><td class="center">38.4</td><td class="center">Limited</td><td>Federal-state coordination; laboratory network coverage</td></tr>
+    <tr><td>Bangladesh</td><td class="center">29.3</td><td class="center">31.7</td><td class="center">Limited</td><td>Population density; informal sector healthcare; flooding</td></tr>
+    <tr><td>Sierra Leone</td><td class="center">18.4</td><td class="center">22.1</td><td class="center">Very Limited</td><td>Post-Ebola system fragility; workforce depletion</td></tr>
+    <tr><td>United Kingdom</td><td class="center">71.3</td><td class="center">76.8</td><td class="center">Good</td><td>ICU capacity; stockpile coverage; political preparedness</td></tr>
+  </table>
+
+  <h2 class="doc-h2">5.3 Military and Civil Contingency Support</h2>
+
+  <p>Military Aid to Civil Authorities (MACA) represents an important augmentation of civilian response capacity during major public health emergencies. The United Kingdom maintains a standing MACA planning capability within the Ministry of Defence, and the Army, Royal Navy, and Royal Air Force each maintain designated units capable of deployment in support of civil emergency response.</p>
+
+  <p>The Committee received evidence from the Deputy Chief of the Defence Staff (Military Capability) setting out the principal contributions which Defence could make in a pandemic scenario. These include: logistical support for the distribution of antivirals and PPE from the national stockpile; deployment of Royal Army Medical Corps (RAMC) personnel to supplement NHS clinical capacity; provision of military field hospitals and emergency shelter capability; support for quarantine enforcement through the use of military cordons in extremis; and air transport of critical medical supplies, personnel, and — in the most severe scenarios — mass casualty management.</p>
+
+  <p>The Committee also received evidence highlighting the limitations of MACA. The total deployable medical personnel available from all three services amounts to approximately 3,400 trained medics and nurses, of whom around 2,100 could be made available for domestic deployment without compromising ongoing overseas commitments. This figure represents a meaningful augmentation but not a transformation of NHS capacity at the scales required under Scenario B or C conditions.</p>
+
+  <h2 class="doc-h2">5.4 Strategic Stockpiles</h2>
+
+  <p>The national strategic stockpile is the primary pre-positioned resource available to the Government at the outset of a major outbreak. It consists of pharmaceutical products — principally antivirals, vaccines where pre-positioned, and antibiotics for secondary bacterial infection — and personal protective equipment (PPE), including gloves, surgical masks, respirators (FFP3 grade), gowns, face shields, and eye protection. The stockpile also includes a reserve of mechanical ventilators.</p>
+
+  <table class="data-table">
+    <caption>Table 5.3 — Strategic Stockpile Inventory (England, as at January 2016)</caption>
+    <tr>
+      <th>Item</th>
+      <th class="right">Quantity Held</th>
+      <th class="right">Scenario A Coverage</th>
+      <th class="right">Scenario B Coverage</th>
+      <th>Days to Depletion (Scenario B)</th>
+    </tr>
+    <tr><td>Oseltamivir (adult treatment courses)</td><td class="right">14,600,000</td><td class="right">22.4% pop.</td><td class="right">4.8% pop.</td><td>~28–41 days</td></tr>
+    <tr><td>Zanamivir (adult treatment courses)</td><td class="right">2,400,000</td><td class="right">3.7% pop.</td><td class="right">0.8% pop.</td><td>~10–18 days</td></tr>
+    <tr><td>FFP3 Respirators</td><td class="right">38,000,000</td><td class="right">Sufficient</td><td class="right">~38 days (NHS use)</td><td>~38 days</td></tr>
+    <tr><td>Surgical Masks (type IIR)</td><td class="right">120,000,000</td><td class="right">Sufficient</td><td class="right">~60 days (NHS use)</td><td>~60 days</td></tr>
+    <tr><td>Full PPE Gowns</td><td class="right">16,000,000</td><td class="right">Sufficient</td><td class="right">~22 days (NHS use)</td><td>~22 days</td></tr>
+    <tr><td>Reserve Ventilators</td><td class="right">1,248</td><td class="right">Adequate</td><td class="right">Wholly inadequate</td><td>Immediate shortfall</td></tr>
+    <tr><td>Pre-positioned antibiotic reserve</td><td class="right">Classified</td><td class="right">—</td><td class="right">—</td><td>—</td></tr>
+  </table>
+
+  <div class="warning-box">
+    <div class="warn-label">Critical Concern — Stockpile Adequacy</div>
+    The Committee is deeply concerned by the stockpile data. In a Scenario B pandemic, critical PPE for NHS healthcare workers — the essential protective resource — would be depleted within 22–60 days depending on the item. Antiviral coverage at population level is wholly inadequate for severe pandemic conditions. The reserve ventilator stockpile of 1,248 units against a projected need of 62,000+ represents a 50-fold shortfall. The Committee finds that this situation — known to the Government for several years — has not been adequately addressed.
+  </div>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>32</span>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- CASE STUDIES -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">6. Case Study Simulations</span>
+  </div>
+
+  <h1 class="doc-h1">6. Case Study Simulations</h1>
+
+  <p>The Committee examined three detailed case study scenarios, each designed to illuminate specific aspects of the Commonwealth's preparedness and response capability. These are constructed scenarios — not historical reconstructions — though they draw extensively on historical outbreak experience and the Committee's modelling framework. Each scenario includes a structured timeline, infection curve, government response stages, and analysis of critical decision points.</p>
+
+  <h2 class="doc-h2">6.1 Case Study One: West African Outbreak Escalation</h2>
+
+  <h3 class="doc-h3">Scenario Description</h3>
+  <p>A novel filovirus — designated provisionally as WAFV-1 — is identified in a peri-urban settlement in Guinea in late January of the model year. The pathogen exhibits clinical features consistent with haemorrhagic fever but is initially misdiagnosed as severe malaria by overstretched district health workers. Transmission occurs through direct contact with bodily fluids, but pre-symptomatic shedding is significantly higher than in Ebola virus disease, enabling transmission from individuals who appear clinically well.</p>
+
+  <div class="scenario-header">Timeline — WAFV-1 Outbreak (Days 1–180)</div>
+  <div class="scenario-body">
+    <div class="timeline-item">
+      <span class="timeline-day">Days 1–8</span>
+      <div class="timeline-content">Index case presents to district hospital in Conakry suburbs. Admitted with fever, myalgia, and haemorrhagic signs. Treated for presumed severe malaria. Two healthcare workers and three family contacts infected through unprotected contact. Healthcare workers continue working while symptomatic.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 9–18</span>
+      <div class="timeline-content">Secondary cases presenting at four hospitals across Conakry. Ministry of Health notified by district health officer. WHO Country Office alerted. National laboratory capacity insufficient for novel pathogen — samples dispatched to Dakar reference laboratory. Estimated 87–140 infected persons. First death recorded Day 12 (healthcare worker).</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 19–28</span>
+      <div class="timeline-content">Dakar laboratory confirms novel filovirus. WHO Emergency Committee convened. PHE Imported Fever Service placed on heightened alert. An estimated 620–1,080 infected individuals across Guinea. Sierra Leone border communities reporting similar cases — cross-border transmission confirmed Day 24. International media coverage begins. Travel concerns raised by UK Foreign Office.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 29–45</span>
+      <div class="timeline-content">WHO declares Public Health Emergency of International Concern (PHEIC) on Day 31. UK government activates COBR. PHE heightens port health surveillance at Heathrow and Gatwick. Screening protocols introduced for travellers from affected countries. An estimated 3,200–5,400 infected across Guinea and Sierra Leone. Healthcare system in Conakry overwhelmed — mass casualty management framework activated. UK offers medical team deployment.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 46–70</span>
+      <div class="timeline-content">Epidemic spreading across Guinea, Sierra Leone, and southern Liberia. Estimated 18,000–26,000 infections; 4,100–5,900 deaths. UK deployed medical team of 240 personnel operating two field hospitals. First suspected imported case detected at Heathrow: UK national returning from Sierra Leone transferred immediately to Royal Free HCID unit. Test positive. Contact tracing initiated — 47 direct contacts identified and monitored. No secondary UK transmission confirmed in this period.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 71–100</span>
+      <div class="timeline-content">West African outbreak continues to escalate despite international response. Total cases estimated at 78,000–112,000. Mortality among untreated cases estimated at 64%. UK HCID unit treating three confirmed imported cases. One death in UK (Day 89). Contact tracing has identified 214 contacts in UK; no community transmission. International emergency coordination conference convened in London — 23 countries attending. Military logistical support requested by Guinea government.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 101–140</span>
+      <div class="timeline-content">Potential vaccine candidate fast-tracked; Phase I trial commenced. West African outbreak appears to plateau — cases potentially exceeding 200,000. Four UK confirmed cases total; all managed in HCID units; one fatality. Significant UK public anxiety; panic purchasing of face masks. Social media misinformation creating secondary demand surges. Isolation fatigue evident in affected West African communities, complicating contact tracing.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 141–180</span>
+      <div class="timeline-content">West African outbreak shows gradual decline under sustained response. Final case count: approximately 310,000–380,000 infections; 198,000–242,000 deaths (CFR ~64% overall, substantially lower in treated cases). UK: 4 confirmed cases, 1 death, 0 secondary transmissions. PHE standdown begins Day 175. Committee finds response was adequate within UK but notes critical systemic weaknesses in international detection infrastructure.</div>
+    </div>
+  </div>
+
+  <h3 class="doc-h3">Case Study 1 — Infection Curve (West Africa)</h3>
+  <div class="curve-chart">
+    <div class="curve-bar-row"><span class="curve-label">Day 10</span><div class="curve-bar amber" style="width:5px"></div><span class="curve-val">~100</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Day 20</span><div class="curve-bar amber" style="width:15px"></div><span class="curve-val">~800</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Day 30</span><div class="curve-bar orange" style="width:30px"></div><span class="curve-val">~4,300</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Day 50</span><div class="curve-bar orange" style="width:80px"></div><span class="curve-val">~22,000</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Day 70</span><div class="curve-bar red" style="width:200px"></div><span class="curve-val">~95,000</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Day 90</span><div class="curve-bar red" style="width:310px"></div><span class="curve-val">~148,000</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Day 110</span><div class="curve-bar red" style="width:360px"></div><span class="curve-val">~172,000</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Day 130</span><div class="curve-bar red" style="width:330px"></div><span class="curve-val">~158,000</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Day 160</span><div class="curve-bar orange" style="width:180px"></div><span class="curve-val">~86,000</span></div>
+    <div class="curve-bar-row"><span class="curve-label">Day 180</span><div class="curve-bar" style="width:60px"></div><span class="curve-val">~29,000</span></div>
+    <div style="font-size:8pt; color:var(--text-light); margin-top:2mm; font-style:italic;">Cumulative active infections, West African outbreak region. Bar widths proportional to case load.</div>
+  </div>
+
+  <h3 class="doc-h3">Analysis — Critical Lessons from Case Study 1</h3>
+  <p>The Committee draws three principal lessons from this scenario. First, the delay between initial case presentation and definitive diagnosis — 19 days in this model — is the defining factor in the outbreak's eventual scale. A delay of 9 days (i.e., detection on Day 10) would, according to the modelling, have reduced final case count by approximately 68%. Investment in local diagnostic capacity is not merely a development objective; it is a direct defence of UK public health.</p>
+
+  <p>Second, the scenario demonstrates the adequacy — in isolation — of UK HCID arrangements for imported VHF cases at low numbers. The Royal Free's specialist capacity performed well in managing four confirmed cases. It would not have been adequate had community transmission been established; HCID capacity would have been exhausted within days.</p>
+
+  <p>Third, the scenario reveals the speed at which public anxiety can outrun official communication. The Committee recommends that a pre-agreed public communication strategy, with designated spokespeople, approved messaging frameworks, and social media monitoring capability, be maintained in readiness at all times, rather than constructed reactively during an emergency.</p>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>38</span>
+  </div>
+</div>
+
+<!-- CASE STUDY 2 -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">6. Case Study Simulations (continued)</span>
+  </div>
+
+  <h2 class="doc-h2">6.2 Case Study Two: South Asian Urban Spread</h2>
+
+  <h3 class="doc-h3">Scenario Description</h3>
+  <p>A novel reassortant influenza A virus — designated SAIAV-H9N3 — emerges from an intensive poultry market in the peri-urban belt of Dhaka, Bangladesh. The virus combines the transmissibility of seasonal H3N2 with surface proteins against which existing human immunity is negligible, yielding an R₀ of 2.6–3.1 in the dense urban environment. The incubation period of 2–4 days, combined with a 1–2 day pre-symptomatic infectious period, enables rapid seeding across Dhaka's 8.9 million-person metropolitan area before significant public health response is mobilised.</p>
+
+  <div class="scenario-header">Timeline — SAIAV-H9N3 Outbreak (Days 1–180)</div>
+  <div class="scenario-body">
+    <div class="timeline-item">
+      <span class="timeline-day">Days 1–10</span>
+      <div class="timeline-content">Cluster of atypical severe respiratory illness identified at Dhaka Medical College Hospital. Initial clinical impression: influenza-like illness with unusually high rates of pneumonia and rapid progression to respiratory failure. Hospital laboratory cannot characterise novel strain — samples sent to Institute of Epidemiology, Disease Control and Research (IEDCR). An estimated 2,400–4,100 exposed persons in Dhaka metro area during this period.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 11–20</span>
+      <div class="timeline-content">IEDCR identifies novel influenza A reassortant. WHO and Bangladesh Ministry of Health alerted. Dhaka Medical College hospital wards overwhelmed; patient transfers suspended. Similar cases reported from Chittagong (Bangladesh's second city, population 7.2 million). First international traveller cases detected: UK (Heathrow, Day 17), Malaysia (Day 15), Gulf states (Day 16). PHE activates heightened surveillance. Estimated 28,000–44,000 infections in Bangladesh.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 21–35</span>
+      <div class="timeline-content">WHO declares PHEIC Day 23. UK activates National Pandemic Response at Tier 2. Antiviral dispensing protocol activated; oseltamivir distribution begins through NHS dispensing nodes. School closures recommended in England but not yet mandated. Widespread community transmission in London, Manchester, and Birmingham detected — seeded by travellers during detection window. Indian, Pakistani, and Nepali health authorities all report cases. Estimated UK infections: 12,000–19,000.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 36–60</span>
+      <div class="timeline-content">Exponential growth phase in the UK. Schools formally closed Day 40. Large gatherings prohibited Day 42. NHS hospitals entering surge protocols. ICU occupancy exceeding 85% in London NHS trusts by Day 54. Military field hospital units placed on 48-hour readiness. South Asian cases estimated at 4.2–6.8 million. India's Ministry of Health activates national emergency response framework. Inter-state movement restrictions imposed in Uttar Pradesh and West Bengal. Estimated UK infections: 380,000–580,000.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 61–90</span>
+      <div class="timeline-content">UK peak incidence reached approximately Day 82. NHS critical care capacity exceeded by Day 67 — MACA deployed, military field hospitals operational in Birmingham, Manchester, and London ExCeL Centre. Antiviral stockpile exhausted (Day 74 — treatment-prioritised allocation). PPE shortages reported by 68% of NHS trusts. CFR in UK: 1.8% overall, rising to 4.2% for over-70s. Total UK deaths by Day 90: approximately 22,400. Bangladesh health system collapsed Day 44. India mortality: estimated 180,000 by Day 90.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 91–130</span>
+      <div class="timeline-content">UK incidence begins to decline as population-level immunity builds and non-pharmaceutical interventions take effect. Emergency ventilator procurement from international suppliers (Germany, France, South Korea) partially fills gap — 4,800 additional ventilators secured by Day 105. Vaccine development: candidate identified, Phase I trial commenced Day 95. Manufacturing capacity committed. Estimated completion of mass vaccination programme: 14–18 months. UK deaths: approximately 61,000 by Day 130.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 131–180</span>
+      <div class="timeline-content">UK epidemic tailing off. Second wave risk under active assessment. Schools reopened with enhanced ventilation and hygiene protocols Day 148. Mass vaccination programme committed to 2017 delivery. Total UK infections by Day 180: approximately 8.4–12.2 million. Total UK deaths: approximately 84,000–142,000 (CFR range reflecting improved treatment protocols in later phase). South Asia total deaths (180 days): estimated 1.8–3.4 million.</div>
+    </div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card">
+      <div class="stat-number">8.4–12.2m</div>
+      <div class="stat-label">UK infections by Day 180</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">84–142k</div>
+      <div class="stat-label">UK deaths by Day 180</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">1.8–3.4m</div>
+      <div class="stat-label">South Asia deaths (180 days)</div>
+    </div>
+  </div>
+
+  <h3 class="doc-h3">Analysis — Critical Decision Points</h3>
+  <p>This scenario reveals several critical decision points at which different government choices would have materially different outcomes. The Committee highlights three in particular.</p>
+
+  <p><strong>Decision Point 1 — NPI Timing.</strong> The model was re-run with school closures and gathering prohibitions implemented 7 days earlier (Day 33 rather than Day 40). Under this scenario, peak incidence is reduced by approximately 34% and NHS ICU occupancy at peak falls from 2.4 times available capacity to 1.6 times — still severely overstretched, but potentially compatible with managed care rather than crisis triage. The Committee finds that speed of NPI activation is among the most consequential decisions available to government, and recommends that pre-agreed trigger criteria — rather than ad hoc ministerial deliberation — govern NPI implementation.</p>
+
+  <p><strong>Decision Point 2 — Antiviral Prioritisation.</strong> Under the model's baseline assumptions, oseltamivir was available on a treated-first basis until Day 74, at which point population-wide stockpiles were exhausted. An alternative prioritisation strategy — limiting distribution to clinical and healthcare workers, and the highest-risk clinical groups — would extend effective antiviral availability to Day 91 and, critically, reduce healthcare worker attrition by an estimated 18–26%.</p>
+
+  <p><strong>Decision Point 3 — International Communication.</strong> The 5-day delay between IEDCR identification of the novel strain (Day 11) and WHO PHEIC declaration (Day 23) reflects a failure of international communication systems. The Committee's specialist adviser Professor Elena Marchetti (University of Edinburgh) estimated that a 5-day reduction in this delay would have reduced global spread by an estimated 22–31% during the critical early-dissemination phase, when traveller-mediated seeding is most consequential.</p>
+
+  <h2 class="doc-h2">6.3 Case Study Three: Domestic UK Outbreak</h2>
+
+  <h3 class="doc-h3">Scenario Description</h3>
+  <p>This scenario models the emergence of a novel bacterial pathogen — provisionally designated UKRP-1 (UK Respiratory Pathogen 1) — from within the United Kingdom itself, without an identified international precursor. The pathogen is a highly virulent, extensively drug-resistant variant of Streptococcus pneumoniae, expressing a novel toxin profile that significantly increases the severity of pneumococcal disease. It first manifests as an apparent cluster of unusually severe pneumonia cases in elderly residents of care homes in Yorkshire and Humberside.</p>
+
+  <div class="scenario-header">Timeline — UKRP-1 Domestic Outbreak (Days 1–180)</div>
+  <div class="scenario-body">
+    <div class="timeline-item">
+      <span class="timeline-day">Days 1–14</span>
+      <div class="timeline-content">Three care homes in West Yorkshire report unusual clustering of severe pneumonia cases with high mortality (5 deaths in 72 hours across 3 facilities). GP practices alert local PHE Health Protection Team. Clinical samples taken from 18 patients; standard antibiotic treatment initiated (co-amoxiclav, clarithromycin). Partial response only — infection continues to progress in 12 of 18 treated patients. SGSS flags elevated pneumonia admissions in Yorkshire NHS trusts. PHE outbreak investigation team deployed, Day 8.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 15–25</span>
+      <div class="timeline-content">PHE laboratory characterisation confirms extensively drug-resistant Streptococcus pneumoniae with novel toxin gene. Carbapenems partially effective; combination therapy initiated. PHE Incident Director declares national enhanced surveillance. NHS England notified. Cases now confirmed in 7 Yorkshire care homes (82 infected, 29 deaths, CFR 35.4%). First non-care home cases: 3 hospital patients, 2 community cases. Concern about hospital dissemination. National Incident Management Team convened.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 26–45</span>
+      <div class="timeline-content">Outbreak extends to Greater Manchester (14 care homes affected) and Tyne and Wear. Cases confirmed in 4 NHS hospitals — hospital transmission routes being investigated. Care home visitor restrictions implemented nationally. Enhanced infection control measures in all NHS settings. Antbiotic combination therapy (meropenem + linezolid + rifampicin) showing 60% clinical response rate. Emergency stockpile of meropenem activated. National media coverage; public anxiety regarding antibiotic resistance.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 46–75</span>
+      <div class="timeline-content">Containment failing in care home sector — UKRP-1 has spread to 147 care homes across England and 23 NHS hospital trusts. Total confirmed cases: 2,840; deaths: 986 (CFR 34.7%). PHE requests activation of COBRA. Secretary of State for Health makes statement to Parliament. Emergency powers considered to restrict movement of care home residents and staff. Vaccine development initiated but estimated 18–24 months to population-level coverage. Genomic sequencing confirms emergence of novel sub-lineage with enhanced transmissibility in hospital environments.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 76–120</span>
+      <div class="timeline-content">UKRP-1 now confirmed in 312 care homes, 47 NHS trusts, and 6 community clusters not linked to care homes. International spread: 4 cases confirmed in Germany (linked to UK care visitors); 2 in Netherlands; 1 in Australia. WHO emergency consultation convened. Stringent visitor restrictions in care sector and enhanced hospital isolation contribute to modest deceleration of growth. Total UK cases by Day 120: 9,240; deaths: 3,206. CFR stable at approximately 34.7%. Research consortium identifies two potentially repurposed antifungal agents with in vitro activity — human trials initiated.</div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-day">Days 121–180</span>
+      <div class="timeline-content">Combination regimen revised with addition of fosfomycin — clinical response rate improves to 71%. Care home sector experiencing severe staffing crisis (22% of care workers in affected regions self-isolating or refusing attendance). Government emergency funding of £1.4bn for sector. Outbreak begins to plateau — Day 160 weekly cases declining for first time. Total confirmed UK cases by Day 180: 18,400; deaths: 6,380. Significant NHS capacity occupied throughout by UKRP-1 admissions — scheduled care effectively suspended in affected regions for 90+ days.</div>
+    </div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card">
+      <div class="stat-number">18,400</div>
+      <div class="stat-label">Confirmed UK cases by Day 180</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">6,380</div>
+      <div class="stat-label">UK deaths (CFR ~34.7%)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">£1.4bn</div>
+      <div class="stat-label">Emergency care sector funding</div>
+    </div>
+  </div>
+
+  <h3 class="doc-h3">Analysis — AMR-Specific Preparedness Gaps</h3>
+  <p>This scenario, while more contained than the pandemic influenza case study, illustrates a category of risk — antimicrobial resistance — for which the Committee finds preparedness to be particularly underdeveloped. Unlike pandemic influenza, for which detailed preparedness plans, stockpiles, and manufacturing commitments exist, the Committee finds no equivalent framework for managing a mass-casualty AMR outbreak. The National Action Plan on AMR, published in 2014, addresses the reduction of AMR through antimicrobial stewardship and investment in new antibiotic development, but does not provide an operational framework for managing an active AMR-driven outbreak at the scale modelled here.</p>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>42</span>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- ECONOMIC IMPACT -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">7. Economic Impact Analysis</span>
+  </div>
+
+  <h1 class="doc-h1">7. Economic Impact Analysis</h1>
+
+  <h2 class="doc-h2">7.1 Overview and Modelling Approach</h2>
+
+  <p>The Committee commissioned economic impact modelling from the National Institute of Economic and Social Research (NIESR), supplemented by analysis from HM Treasury's Civil Contingencies Unit and independent peer review. The modelling employs a computable general equilibrium (CGE) framework calibrated to the UK's 2015 national accounts, with extensions for health sector dynamics, labour market impacts, and trade disruption. Three scenarios — corresponding to the epidemiological scenarios in Section 4 — are modelled for the United Kingdom, with commentary on Commonwealth-wide economic effects where data permitted.</p>
+
+  <p>The economic impact of a pandemic operates through four principal transmission channels: <strong>direct mortality effects</strong> (loss of economically active population); <strong>morbidity effects</strong> (workforce absence, reduced productivity, disability); <strong>behavioural effects</strong> (voluntary reduction in economic activity driven by risk aversion, social distancing, and avoidance of services); and <strong>policy response effects</strong> (non-pharmaceutical interventions including school closures, business restrictions, travel limitations, and — in extreme cases — legally mandated lockdowns).</p>
+
+  <h2 class="doc-h2">7.2 UK GDP Impact Projections</h2>
+
+  <table class="data-table">
+    <caption>Table 7.1 — Projected UK GDP Impact by Scenario (Percentage Change from Baseline)</caption>
+    <tr>
+      <th>Time Period</th>
+      <th class="center">Scenario A<br>(Moderate)</th>
+      <th class="center">Scenario B<br>(Severe Pandemic)</th>
+      <th class="center">Scenario C<br>(Collapse)</th>
+    </tr>
+    <tr><td>Q1 (outbreak quarter)</td><td class="center">–0.8%</td><td class="center">–3.2%</td><td class="center">–8.4%</td></tr>
+    <tr><td>Year 1 (full year impact)</td><td class="center">–1.4%</td><td class="center">–4.2%</td><td class="center">–11.8%</td></tr>
+    <tr><td>Year 2</td><td class="center">–0.3%</td><td class="center">–2.1%</td><td class="center">–6.4%</td></tr>
+    <tr><td>Year 3</td><td class="center">+0.8%</td><td class="center">–0.6%</td><td class="center">–3.2%</td></tr>
+    <tr><td>Year 4</td><td class="center">+1.2%</td><td class="center">+0.4%</td><td class="center">–1.1%</td></tr>
+    <tr><td>Year 5</td><td class="center">+0.6%</td><td class="center">+1.1%</td><td class="center">+0.2%</td></tr>
+    <tr><td><strong>Cumulative 5yr (£bn)</strong></td><td class="center"><strong>–£47bn</strong></td><td class="center"><strong>–£248bn</strong></td><td class="center"><strong>–£762bn</strong></td></tr>
+  </table>
+
+  <div class="finding-box">
+    <div class="finding-label">Finding — Economic Severity</div>
+    The Committee finds that even a moderate outbreak (Scenario A) would cause economic disruption broadly comparable to a severe but contained financial crisis, with cumulative GDP losses exceeding £47 billion over five years. A severe pandemic (Scenario B) would represent an economic shock of a magnitude not experienced in peacetime in the modern era, with cumulative losses approaching £250 billion. The Scenario C case, at £762 billion cumulative loss, would require government fiscal interventions on a scale incompatible with existing borrowing and spending frameworks.
+  </div>
+
+  <h2 class="doc-h2">7.3 Sectoral Impact Analysis</h2>
+
+  <p>The economic impact of a pandemic is not uniformly distributed across sectors. The NIESR modelling distinguishes between sectors with high contact intensity (where both direct disease risk and behavioural avoidance are greatest) and capital-intensive or remote-working compatible sectors (where disruption is primarily a function of supply chain effects and workforce absenteeism rather than direct demand collapse).</p>
+
+  <table class="data-table">
+    <caption>Table 7.2 — Projected Sectoral GDP Impact (Year 1, Scenario B: Severe Pandemic)</caption>
+    <tr>
+      <th>Sector</th>
+      <th class="right">2015 GDP Contribution (£bn)</th>
+      <th class="right">Year 1 Impact (£bn)</th>
+      <th class="right">Year 1 % Change</th>
+    </tr>
+    <tr><td>Accommodation &amp; Food Services</td><td class="right">61.4</td><td class="right">–38.1</td><td class="right">–62.1%</td></tr>
+    <tr><td>Transport &amp; Storage</td><td class="right">87.2</td><td class="right">–46.2</td><td class="right">–53.0%</td></tr>
+    <tr><td>Arts, Entertainment &amp; Recreation</td><td class="right">28.3</td><td class="right">–14.8</td><td class="right">–52.3%</td></tr>
+    <tr><td>Retail Trade</td><td class="right">104.6</td><td class="right">–41.8</td><td class="right">–40.0%</td></tr>
+    <tr><td>Construction</td><td class="right">109.8</td><td class="right">–32.9</td><td class="right">–30.0%</td></tr>
+    <tr><td>Education</td><td class="right">97.4</td><td class="right">–18.5</td><td class="right">–19.0%</td></tr>
+    <tr><td>Manufacturing</td><td class="right">175.2</td><td class="right">–24.5</td><td class="right">–14.0%</td></tr>
+    <tr><td>Healthcare &amp; Social Work</td><td class="right">144.6</td><td class="right">+22.4</td><td class="right">+15.5%</td></tr>
+    <tr><td>Financial Services</td><td class="right">124.8</td><td class="right">–6.2</td><td class="right">–5.0%</td></tr>
+    <tr><td>Information &amp; Communication</td><td class="right">93.4</td><td class="right">+4.7</td><td class="right">+5.0%</td></tr>
+    <tr><td><strong>Total Economy (GDP)</strong></td><td class="right"><strong>£1,887bn</strong></td><td class="right"><strong>–£248bn (approx.)</strong></td><td class="right"><strong>–4.2% to –7.6%</strong></td></tr>
+  </table>
+
+  <h2 class="doc-h2">7.4 Trade Disruption Modelling</h2>
+
+  <p>The United Kingdom's trade flows — both in goods and services — would be severely disrupted by a pandemic of the severity modelled in Scenario B. The modelling identifies four principal mechanisms of trade disruption: border and port congestion arising from enhanced health screening and the diversion of transport capacity; supply chain failure in internationally sourced goods, particularly from regions with severe outbreak burden; demand collapse for international tourism and business travel services; and financial market disruption reducing trade credit availability and increasing insurance premia.</p>
+
+  <table class="data-table">
+    <caption>Table 7.3 — Trade Disruption Projections (Scenario B, Year 1)</caption>
+    <tr>
+      <th>Trade Category</th>
+      <th class="right">Baseline Value (2015, £bn)</th>
+      <th class="right">Projected Year 1 Change (£bn)</th>
+      <th class="right">% Change</th>
+    </tr>
+    <tr><td>Goods Exports (total)</td><td class="right">289.7</td><td class="right">–86.9</td><td class="right">–30.0%</td></tr>
+    <tr><td>Goods Imports (total)</td><td class="right">414.3</td><td class="right">–103.6</td><td class="right">–25.0%</td></tr>
+    <tr><td>Services Exports (total)</td><td class="right">232.8</td><td class="right">–93.1</td><td class="right">–40.0%</td></tr>
+    <tr><td>Services Imports (total)</td><td class="right">182.4</td><td class="right">–65.7</td><td class="right">–36.0%</td></tr>
+    <tr><td>Inbound Tourism</td><td class="right">22.1</td><td class="right">–17.7</td><td class="right">–80.0%</td></tr>
+    <tr><td>Pharmaceutical Supply (imports)</td><td class="right">22.6</td><td class="right">–4.5</td><td class="right">–20.0%</td></tr>
+  </table>
+
+  <h2 class="doc-h2">7.5 Healthcare Cost Escalation</h2>
+
+  <p>A pandemic of Scenario B severity would impose extraordinary additional costs on the NHS and wider public sector, substantially exceeding any pre-existing emergency health reserve. The NIESR model estimates additional NHS expenditure required under Scenario B — over and above baseline budgets — as follows: emergency capacity expansion (field hospitals, temporary facilities, equipment procurement), £4.2–6.8 billion; surge workforce costs (overtime, agency staff, military deployment), £1.4–2.2 billion; pharmaceutical procurement (emergency antiviral and antibiotic orders), £0.8–1.4 billion; PPE emergency procurement, £0.6–1.1 billion; public communications and logistics, £0.3–0.5 billion. Total additional NHS expenditure under Scenario B: approximately <strong>£7.3–12.0 billion</strong> over the epidemic's principal phase.</p>
+
+  <h2 class="doc-h2">7.6 Workforce Loss Estimates</h2>
+
+  <table class="data-table">
+    <caption>Table 7.4 — Workforce Impact Projections (England, Scenario B, Year 1)</caption>
+    <tr>
+      <th>Cause</th>
+      <th class="right">Workforce Days Lost (millions)</th>
+      <th class="right">Equivalent FTE Jobs</th>
+    </tr>
+    <tr><td>Illness and recovery (infected workers)</td><td class="right">142–228</td><td class="right">389,000–624,000</td></tr>
+    <tr><td>Caring for sick family members</td><td class="right">68–112</td><td class="right">186,000–307,000</td></tr>
+    <tr><td>School closures (childcare disruption)</td><td class="right">94–148</td><td class="right">257,000–405,000</td></tr>
+    <tr><td>Voluntary absence (fear of infection)</td><td class="right">52–88</td><td class="right">142,000–241,000</td></tr>
+    <tr><td>Bereavement leave</td><td class="right">8–14</td><td class="right">22,000–38,000</td></tr>
+    <tr><td><strong>Total</strong></td><td class="right"><strong>364–590</strong></td><td class="right"><strong>996,000–1,615,000</strong></td></tr>
+  </table>
+
+  <p>The Committee notes that the upper bound of these projections — a loss of approximately 1.6 million full-time equivalent workers over the year — would represent a workforce impact broadly comparable to the total employment of Scotland's entire working-age population. The sectors most severely affected would be those requiring physical presence: healthcare, social care, food retail, utilities, and transport — precisely those sectors on which the functioning of society most critically depends during an emergency.</p>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>50</span>
+  </div>
+</div>
+
+<!-- INTERNATIONAL COORDINATION -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">8. International Coordination</span>
+  </div>
+
+  <h1 class="doc-h1">8. International Coordination</h1>
+
+  <h2 class="doc-h2">8.1 The Commonwealth Health Architecture</h2>
+
+  <p>The Commonwealth of Great Britain does not maintain a dedicated supranational health agency, in contrast to the European Union's European Centre for Disease Prevention and Control (ECDC). Health is a matter primarily for individual member state governments, with Commonwealth-level coordination operating principally through: the Commonwealth Health Ministers Meeting (CHMM), which convenes biannually; the Commonwealth Secretariat's Health Division, a small technical unit with an annual budget of approximately £28 million; and a network of bilateral and multilateral technical assistance relationships, often facilitated but not formally coordinated by the Secretariat.</p>
+
+  <p>The Committee finds that this architecture, while appropriate for a broad range of health development and policy coordination purposes, is inadequate for managing an acute, time-sensitive pandemic response. The CHMM meeting cycle is too infrequent and too formalised to serve as the principal decision-making body during an emergency. The Health Division lacks both the budget and the mandate to direct operational response. And the absence of a shared Commonwealth stockpile, pre-agreed mutual assistance protocols, or a standing health emergency operations centre means that cooperation in a genuine emergency depends on improvised bilateral negotiation at precisely the moment when time is least available.</p>
+
+  <div class="finding-box">
+    <div class="finding-label">Finding — Commonwealth Architecture</div>
+    The Committee finds that the Commonwealth's health governance architecture is structurally unsuited to the demands of pandemic response. The creation of a Commonwealth Health Security Council with standing operational authority, dedicated emergency funding, and a pre-positioned logistics capability represents, in the Committee's assessment, the single most important institutional reform recommended in this report.
+  </div>
+
+  <h2 class="doc-h2">8.2 The World Health Organisation</h2>
+
+  <p>The World Health Organisation (WHO) serves as the principal international authority for global health emergency response, operating under the legal framework of the International Health Regulations (IHR 2005). The IHR establishes legally binding obligations on member states — including all Commonwealth members — to develop specified core public health capacities, to notify WHO of events constituting potential Public Health Emergencies of International Concern (PHEIC), and to comply with WHO recommendations issued under a PHEIC declaration.</p>
+
+  <p>The Ebola epidemic of 2014–16 exposed significant weaknesses in the WHO's emergency response capacity. The Committee received evidence from Dr. Jonathan Hayward, formerly of the WHO Health Emergencies Cluster, describing the organisation's response to the early Ebola outbreak as characterised by "institutional risk aversion, funding inadequacy, and a fundamental misalignment between WHO's technical excellence in standard health programming and its capacity to mobilise operational response in an acute emergency." The WHO's annual emergency response budget of approximately US$80 million — subsequently increased in light of the Ebola experience — was, in Dr. Hayward's assessment, "wholly inadequate for an organisation expected to coordinate the global response to a major pandemic."</p>
+
+  <p>The United Kingdom has traditionally been among the WHO's most significant donors, contributing approximately £97 million in assessed and voluntary contributions annually. The Committee recommends that the UK government advocate at the May 2016 World Health Assembly for a substantial increase in WHO Emergency Response Capacity funding, and commit to a UK contribution of at least £150 million annually to WHO by 2018.</p>
+
+  <h2 class="doc-h2">8.3 Joint Taskforces and Shared Response Systems</h2>
+
+  <p>The Commonwealth maintains several formal bilateral and multilateral health emergency response arrangements of relevance to outbreak response. The most significant of these are: the UK-Australia Health Security Partnership (2014), establishing a framework for intelligence sharing, joint exercises, and mutual assistance in health emergencies; the Commonwealth Medical Emergency Response Mechanism (CMERM), a voluntary network of national medical emergency teams available for mutual deployment; and the Commonwealth Laboratory Network (CLN), linking 47 national reference laboratories to enable rapid sharing of diagnostic reagents, isolates, and technical expertise.</p>
+
+  <table class="data-table">
+    <caption>Table 8.1 — Key Commonwealth Health Emergency Coordination Mechanisms</caption>
+    <tr>
+      <th>Mechanism</th>
+      <th>Established</th>
+      <th class="center">Members</th>
+      <th>Annual Budget</th>
+      <th>Limitations</th>
+    </tr>
+    <tr><td>Commonwealth Health Ministers Meeting</td><td>1974</td><td class="center">53</td><td>£3.2m</td><td>Biannual, advisory only</td></tr>
+    <tr><td>Commonwealth Medical Emergency Response Mechanism</td><td>2009</td><td class="center">31</td><td>£8.4m</td><td>Voluntary, no dedicated resources</td></tr>
+    <tr><td>Commonwealth Laboratory Network</td><td>2012</td><td class="center">47</td><td>£12.1m</td><td>Technical only; no operational authority</td></tr>
+    <tr><td>UK-Australia Health Security Partnership</td><td>2014</td><td class="center">2</td><td>£4.8m</td><td>Bilateral only; limited to information sharing</td></tr>
+    <tr><td>Commonwealth Emerging Disease Observatory (proposed)</td><td>—</td><td class="center">—</td><td>£22m (proposed)</td><td>Not yet established</td></tr>
+  </table>
+
+  <h2 class="doc-h2">8.4 Air Travel and Border Health</h2>
+
+  <p>International air travel represents the primary mechanism by which a novel pathogen originating in one country or region reaches the United Kingdom and other Commonwealth member states within days of first emergence. The Committee received evidence from the Director of Ports Health for Transport for London indicating that in 2015, London Heathrow handled approximately 74.9 million passengers — a figure projected to reach 95 million by 2020 with the opening of a third runway.</p>
+
+  <p>Port health measures — including enhanced screening, temperature monitoring, and traveller questionnaires — were deployed during the 2009 influenza pandemic and again during the 2014–16 Ebola epidemic. The evidence on their effectiveness is, however, equivocal. Modelling by researchers at the University of Edinburgh, submitted as written evidence, found that temperature screening at airports during the 2009 pandemic detected fewer than 0.5% of infected travellers, owing to the fact that most travellers were in the pre-symptomatic phase of infection when screened. Exit screening from affected countries — where travel occurs before the infectious phase — was found to be substantially more effective, and the Committee recommends that UK government policy prioritise the support of exit screening capacity in countries of concern rather than entry screening at UK airports.</p>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>54</span>
+  </div>
+</div>
+
+<!-- POLICY FAILURES & GAPS -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">9. Policy Failures &amp; Gaps</span>
+  </div>
+
+  <h1 class="doc-h1">9. Policy Failures and Gaps</h1>
+
+  <h2 class="doc-h2">9.1 Structural Underinvestment</h2>
+
+  <p>The Committee's inquiry identified a consistent pattern of structural underinvestment in public health preparedness over the period 2010–16. Public Health England's core budget fell in real terms by approximately 8.4% between its establishment in 2013 and the time of this report, against a backdrop of increasing complexity and breadth of the threat environment it is charged with monitoring. Local authority public health budgets — which were transferred from the NHS to local government as part of the 2012 Health and Social Care Act reforms — have been subject to cumulative reductions of approximately £200 million in real terms since 2013, with disproportionate impact on communicable disease control at community level.</p>
+
+  <p>This pattern of underinvestment is not unique to the United Kingdom. The evidence received from Commonwealth partner states — including Australia, Canada, and South Africa — suggests that pandemic preparedness budgets fell or stagnated in the years following the 2009 influenza pandemic, reflecting a broader tendency for preparedness investment to follow rather than anticipate acute threat. The Committee notes, with concern, that this tendency repeats itself with remarkable consistency across health systems of very different structures and funding models, suggesting a common underlying cause: the political economy of preparedness, which delivers benefits that are diffuse, probabilistic, and temporally distant, while incurring costs that are immediate and visible.</p>
+
+  <h2 class="doc-h2">9.2 The 2011 Pandemic Preparedness Strategy</h2>
+
+  <p>The current governing document for UK pandemic influenza preparedness is the "UK Influenza Pandemic Preparedness Strategy 2011," published by the Department of Health following the 2009 H1N1 pandemic. The Committee's examination of this document and the evidence received from its authors and implementers leads to the following critical findings.</p>
+
+  <p>First, the Strategy's planning assumptions — specifically its central scenario of a pathogen with a CFR of 0.5% and an attack rate of 50% of the population — are widely acknowledged within PHE and the Department of Health to be insufficient as a basis for all-risks preparedness planning. The Strategy acknowledges that higher-severity scenarios are possible, but provides limited operational guidance for managing them. The Committee finds that the planning assumptions embedded in the 2011 Strategy are, in effect, a policy choice to prepare primarily for a moderate scenario, and that the evidence does not support the adequacy of that choice.</p>
+
+  <p>Second, the Strategy has not been substantially updated since its publication. The landscape of pandemic risk — and of healthcare system capacity — has changed materially since 2011. The Ebola epidemic, the evolving MERS-CoV situation, the emergence of AMR as a systemic threat, and the publication of major new modelling and economic impact analyses all constitute developments that should have triggered a systematic review of the Strategy. The Committee is not satisfied that this review has been conducted.</p>
+
+  <div class="warning-box">
+    <div class="warn-label">Critical Gap — Strategy Review</div>
+    The Committee finds that the UK Influenza Pandemic Preparedness Strategy 2011 is materially out of date and does not provide adequate guidance for the range of scenarios the Commonwealth faces. The Committee calls on the Government to commit, in its response to this report, to publishing a fully revised and expanded Pandemic Preparedness Strategy no later than July 2017.
+  </div>
+
+  <h2 class="doc-h2">9.3 Coordination and Command Structures</h2>
+
+  <p>The Committee examined in detail the command and control arrangements that would govern the UK's response to a major pandemic. The evidence revealed a more complex and potentially confused picture than the formal documentation suggests.</p>
+
+  <p>At the highest level, the Civil Contingencies Act 2004 and the National Security Risk Assessment provide the statutory and strategic framework for emergency response. COBRA (Cabinet Office Briefing Rooms) serves as the senior executive body for crisis management, with the Prime Minister or a designated Cabinet minister chairing meetings at which decisions of principle are taken. The NHS Major Incident Plan, the National Pandemic Flu Response Plan, and a series of category-specific frameworks govern operational response.</p>
+
+  <p>The problem, as the Committee was told in direct terms by two former senior civil servants who have participated in pandemic exercise programmes, is that these frameworks were designed for crises with clear beginnings and endings — a major incident, a contained outbreak — rather than the sustained, evolving, multi-domain challenge of a pandemic lasting many months. In exercise conditions, the interfaces between the NHS operational response (managed by NHS England), PHE's public health role, the Department of Health's policy function, the Cabinet Office emergency machinery, and local government responsibilities have consistently produced delays, ambiguities, and duplications that would be consequential in a real emergency.</p>
+
+  <p>The Committee received written evidence from Professor Michael Alderton of University College London's Department of Security and Crime Science presenting analysis of 14 pandemic and major incident exercises conducted between 2010 and 2015. His analysis identified that, on average, decision-making delays attributable to command and control confusion amounted to between 9 and 23 hours in the first 48 hours of each exercise — a period during which, under exponential growth conditions, an outbreak can increase in scale by a factor of four or more.</p>
+
+  <h2 class="doc-h2">9.4 Communication Failures</h2>
+
+  <p>The management of public communication during a health emergency is a distinct professional function requiring specialist expertise, coordinated planning, and genuine political will to convey uncomfortable truths. The Committee's evidence on this aspect of preparedness is, regrettably, among its most critical findings.</p>
+
+  <p>The 2009 influenza pandemic produced significant communication missteps on the part of the UK government: initial risk messaging that oscillated between reassurance and alarm; inconsistent guidance on antiviral use and school closures; and a delayed and inadequate response to the rapidly emerging evidence that the pandemic was less severe than worst-case projections. The result was an erosion of public trust — not in a consistent direction, but in an inconsistent one: some elements of the public came to regard official guidance as excessively cautious; others as insufficiently protective. Both responses reduce compliance with public health interventions in subsequent emergencies.</p>
+
+  <p>The Committee finds that the "Communicating with the Public in a Health Emergency" framework, last published in 2012, is insufficiently detailed to guide communication in a severe pandemic; does not adequately address social media dynamics; and does not include provision for the management of deliberate disinformation campaigns — which the Committee regards as a credible and underplanned threat.</p>
+
+  <h2 class="doc-h2">9.5 Mental Health and Social Impact</h2>
+
+  <p>The planning frameworks reviewed by the Committee deal extensively with the clinical management of infectious disease but give scant attention to the mental health and social impacts of a sustained pandemic response. The evidence from the 2009 pandemic and from the Ebola-affected communities of West Africa suggests that the psychological effects of pandemic conditions — anxiety, grief, social isolation, and trauma among healthcare workers — are substantial and persistent. The Committee regards the absence of an integrated mental health support plan within the pandemic preparedness architecture as a significant gap that should be addressed in the revised Strategy.</p>
+
+  <h2 class="doc-h2">9.6 Infrastructure Vulnerabilities</h2>
+
+  <p>The Committee's terms of reference extended to the intersection between pandemic disease and critical national infrastructure (CNI) resilience. A pandemic of Scenario B or C severity would not merely challenge the healthcare system; it would impose severe pressure on all CNI sectors simultaneously — through workforce attrition, reduced economic activity, supply chain disruption, and the diversion of logistics capacity to emergency health functions.</p>
+
+  <p>The Committee examined specific vulnerability assessments for the following sectors: utilities (electricity, gas, water and wastewater); transport (road freight, rail, aviation, ports); food supply chains; telecommunications; and financial services. The evidence consistently indicated that pandemic planning within these sectors was less developed than planning for sector-specific risks (such as cyber attack or extreme weather). The Cabinet Office did not, in the Committee's assessment, exercise sufficient authority to require pandemic resilience planning from CNI operators to the standard the threat warrants.</p>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>57</span>
+  </div>
+</div>
+
+<!-- STRATEGIC RECOMMENDATIONS -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">10. Strategic Recommendations</span>
+  </div>
+
+  <h1 class="doc-h1">10. Strategic Recommendations</h1>
+
+  <p style="font-style:italic; color: var(--text-mid); margin-bottom:6mm;">The Committee's thirty-two formal recommendations are organised under three time horizons. Each recommendation is accompanied by a lead government body, an indicative cost where assessable, and a reference to the relevant section of evidence.</p>
+
+  <h2 class="doc-h2">10.1 Short-Term Recommendations (0–2 Years)</h2>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 1 — Strategic Reserve Fund</div>
+    <strong>The Government should increase the Strategic Health Emergency Reserve to a minimum of £4.2 billion</strong> within the 2016 Spending Review cycle, specifically ring-fenced for pandemic preparedness: stockpile maintenance and expansion (£1.8bn), surge capacity development (£1.2bn), surveillance infrastructure (£0.6bn), and training and exercise programmes (£0.6bn). <em>Lead: HM Treasury / Department of Health. Estimated cost: £4.2bn. Evidence: Sections 5.3, 5.4.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 2 — Revised Pandemic Strategy</div>
+    <strong>The Department of Health should publish a revised and expanded UK Pandemic Preparedness Strategy</strong> no later than July 2017, incorporating: a full range of severity scenarios (including CFR 2–8% and R₀ up to 4.5); updated stockpile targets consistent with a 40% population coverage objective for antivirals; revised surge capacity targets; and explicit frameworks for multi-pathogen risk. <em>Lead: Department of Health / PHE. Cost: £8m (production and consultation). Evidence: Section 9.2.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 3 — HCID Capacity Expansion</div>
+    <strong>NHS England should commission the immediate expansion of High Consequence Infectious Disease bed capacity</strong> from 22 beds at 4 sites to a minimum of 250 beds at 12 designated sites across England, with associated staff training and infrastructure investment. <em>Lead: NHS England / Department of Health. Estimated cost: £180m capital; £42m/yr revenue. Evidence: Section 5.1.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 4 — Ventilator Reserve</div>
+    <strong>The Government should commission the procurement of 15,000 additional mechanical ventilators</strong> for the national strategic stockpile, with associated maintenance and training contracts, to be operational by March 2018. <em>Lead: Department of Health / NHS Supply Chain. Estimated cost: £280m capital. Evidence: Section 5.4.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 5 — Command and Control Review</div>
+    <strong>The Cabinet Office should commission and publish an independent review of pandemic command and control arrangements</strong>, with particular focus on the interfaces between NHS England, PHE, the Department of Health, and COBRA, and with a mandate to produce a streamlined, pre-agreed decision-authority matrix for use in an emergency declaration. <em>Lead: Cabinet Office Civil Contingencies Secretariat. Estimated cost: £2m. Evidence: Section 9.3.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 6 — Surge Trigger Criteria</div>
+    <strong>PHE and NHS England should jointly develop pre-agreed, quantitative trigger criteria</strong> for the activation of each tier of non-pharmaceutical intervention — including school closures, gathering prohibitions, and travel restrictions — to be published and embedded in the revised Pandemic Strategy. <em>Lead: PHE / NHS England. Cost: £1.5m. Evidence: Section 6.2.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 7 — Antiviral Stockpile Expansion</div>
+    <strong>The national antiviral stockpile should be expanded to provide treatment coverage for a minimum of 40% of the English population</strong>, representing approximately 22.6 million treatment courses (compared to the current 14.6 million), with a parallel expansion in zanamivir reserves for oseltamivir-resistant strains. <em>Lead: Department of Health. Estimated cost: £420m over 3 years. Evidence: Section 5.4.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 8 — PPE Domestic Manufacture</div>
+    <strong>The Government should commission a feasibility study into the domestic manufacture of critical PPE components</strong> — specifically FFP3 respirators and fluid-resistant gowns — with a view to reducing dependence on international supply chains which would be disrupted in a pandemic. <em>Lead: Department of Business, Innovation and Skills / Department of Health. Cost: £1.2m (study). Evidence: Section 5.4.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 9 — WHO Contribution</div>
+    <strong>The Government should commit to increasing its annual contribution to WHO emergency response capacity</strong> to a minimum of £150 million by 2018 and should advocate at the 2016 World Health Assembly for a tripling of WHO's core emergency response budget. <em>Lead: Department for International Development / Foreign and Commonwealth Office. Estimated cost: £53m p.a. (incremental). Evidence: Section 8.2.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 10 — Communication Framework</div>
+    <strong>PHE should commission a full revision of the public health emergency communication framework</strong>, incorporating social media monitoring and response capability, pre-approved messaging hierarchies for different severity scenarios, and explicit protocols for managing deliberate disinformation. <em>Lead: PHE / Government Communication Service. Cost: £4.8m. Evidence: Section 9.4.</em>
+  </div>
+
+  <h2 class="doc-h2">10.2 Medium-Term Recommendations (3–7 Years)</h2>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 11 — Commonwealth Health Security Council</div>
+    <strong>The Government should lead the establishment of a Commonwealth Health Security Council</strong>, convened quarterly in peacetime and continuously during declared health emergencies, with a standing secretariat, a dedicated budget of £200 million per annum, and executive authority to coordinate Commonwealth response to Tier 1 public health events. <em>Lead: Foreign and Commonwealth Office / Commonwealth Secretariat. Estimated cost: £200m p.a. (shared across Commonwealth). Evidence: Section 8.1.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 12 — Shared Commonwealth Stockpile</div>
+    <strong>The Committee recommends the establishment of a Commonwealth strategic health stockpile</strong>, pre-positioned at two hubs (United Kingdom and Australia), containing minimum holdings of antivirals, PPE, diagnostic reagents, and basic hospital equipment sufficient for rapid deployment to member states in need. <em>Lead: Commonwealth Secretariat (Health Division). Estimated cost: £380m capital; £45m p.a. maintenance. Evidence: Sections 5.4, 8.3.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 13 — NHS ICU Expansion</div>
+    <strong>The Government should commission a ten-year programme to double NHS critical care bed capacity in England</strong>, from approximately 4,123 to 8,000+ beds, through a combination of capital investment in new facilities and the redesignation and equipping of existing general beds to critical care standard. <em>Lead: NHS England / Department of Health. Estimated cost: £2.4bn over 10 years. Evidence: Section 5.2.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 14 — Vaccine Manufacturing</div>
+    <strong>The Government should establish and fund a domestic vaccine manufacturing capability</strong> — operating through a public-private partnership — capable of producing 30 million doses per month of a novel influenza or coronavirus vaccine within 100 days of pathogen characterisation. <em>Lead: Department of Health / Department of Business, Innovation and Skills. Estimated cost: £1.6bn capital; £120m p.a. subsidy. Evidence: Sections 4.3, 6.2.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 15 — Partner State Health Systems</div>
+    <strong>The Government should increase bilateral health systems strengthening support to Commonwealth partner states</strong> to £800 million per annum within five years, with a minimum of 40% directed to disease surveillance infrastructure, laboratory capacity, and health worker training in low-income member states. <em>Lead: Department for International Development. Estimated cost: £440m p.a. incremental. Evidence: Section 5.2.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 16 — AMR Action</div>
+    <strong>The Government should publish a revised National AMR Action Plan</strong> by 2017, incorporating an operational response framework for mass-casualty AMR outbreak scenarios, an expanded antibiotic reserve for emergency use, and a dedicated research fund of £200 million for novel antimicrobial development. <em>Lead: Department of Health / PHE. Estimated cost: £220m over 5 years. Evidence: Sections 3.2, 6.3.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 17 — Zoonotic Surveillance</div>
+    <strong>The Government should substantially expand the Animal and Plant Health Agency's zoonotic disease monitoring programme</strong>, increasing the number of monitored livestock and wildlife sites by 300% and establishing real-time data sharing with PHE's human surveillance systems. <em>Lead: Department for Environment, Food and Rural Affairs / PHE. Estimated cost: £38m p.a. Evidence: Section 3.3.</em>
+  </div>
+
+  <h2 class="doc-h2">10.3 Long-Term Structural Reforms (7–15 Years)</h2>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 18 — Pandemic Preparedness Act</div>
+    <strong>The Government should bring forward a Pandemic Preparedness Act</strong>, consolidating the legal framework for health emergency response, clarifying ministerial powers and parliamentary oversight mechanisms, establishing minimum statutory standards for stockpile maintenance and surge capacity, and providing a clear legal basis for the public health measures — including movement restrictions and mandatory isolation — that may be required in a severe pandemic. <em>Lead: Cabinet Office / Department of Health / Ministry of Justice. Evidence: Section 9.3.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 19 — Biosurveillance System</div>
+    <strong>The Government should invest in the development of a next-generation national biosurveillance system</strong>, integrating electronic health records, real-time laboratory data, wastewater epidemiology, environmental sampling, and syndromic surveillance into a single operational picture accessible at national, regional, and local level within minutes. <em>Lead: PHE / NHS Digital. Estimated cost: £480m capital; £65m p.a. Evidence: Section 5.1.</em>
+  </div>
+
+  <div class="recommendation-box">
+    <div class="rec-label">Recommendation 20 — Global Research Consortium</div>
+    <strong>The United Kingdom should lead the establishment of a Commonwealth Research Consortium on Pandemic Preparedness</strong>, bringing together research institutions from across the Commonwealth to conduct joint work on pathogen surveillance, outbreak modelling, vaccine development, and health systems strengthening, with an initial commitment of £150 million over five years from the UK government. <em>Lead: Department for Business, Innovation and Skills / Medical Research Council / Wellcome Trust. Estimated cost: £150m (UK contribution). Evidence: Sections 4.1, 8.3.</em>
+  </div>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>61</span>
+  </div>
+</div>
+
+<!-- APPENDIX A -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">Appendix A: Regional Statistical Tables</span>
+  </div>
+
+  <h1 class="doc-h1">Appendix A: Regional Statistical Tables</h1>
+
+  <div class="appendix-number">Appendix A1</div>
+  <h2 class="doc-h2">A1. United Kingdom Healthcare Infrastructure (2016)</h2>
+
+  <table class="data-table">
+    <caption>Table A1.1 — NHS Acute Trust Key Statistics by Region (England, 2015–16)</caption>
+    <tr>
+      <th>NHS Region</th>
+      <th class="right">Population</th>
+      <th class="right">Acute Trusts</th>
+      <th class="right">General Beds</th>
+      <th class="right">ICU Beds</th>
+      <th class="right">Beds/1,000</th>
+      <th class="right">A&amp;E Depts</th>
+    </tr>
+    <tr><td>London</td><td class="right">8,674,000</td><td class="right">29</td><td class="right">20,847</td><td class="right">842</td><td class="right">2.40</td><td class="right">34</td></tr>
+    <tr><td>Midlands &amp; East</td><td class="right">10,821,000</td><td class="right">24</td><td class="right">24,382</td><td class="right">786</td><td class="right">2.25</td><td class="right">38</td></tr>
+    <tr><td>North West</td><td class="right">7,124,000</td><td class="right">14</td><td class="right">16,424</td><td class="right">528</td><td class="right">2.31</td><td class="right">24</td></tr>
+    <tr><td>North East &amp; Yorkshire</td><td class="right">6,847,000</td><td class="right">12</td><td class="right">15,218</td><td class="right">487</td><td class="right">2.22</td><td class="right">21</td></tr>
+    <tr><td>South East</td><td class="right">9,124,000</td><td class="right">17</td><td class="right">19,438</td><td class="right">624</td><td class="right">2.13</td><td class="right">28</td></tr>
+    <tr><td>South West</td><td class="right">5,612,000</td><td class="right">10</td><td class="right">11,724</td><td class="right">386</td><td class="right">2.09</td><td class="right">18</td></tr>
+    <tr><td>East of England</td><td class="right">6,014,000</td><td class="right">9</td><td class="right">11,832</td><td class="right">368</td><td class="right">1.97</td><td class="right">16</td></tr>
+    <tr><td><em>England subtotal</em></td><td class="right"><em>54,216,000</em></td><td class="right"><em>115</em></td><td class="right"><em>119,865</em></td><td class="right"><em>4,021</em></td><td class="right"><em>2.21</em></td><td class="right"><em>179</em></td></tr>
+    <tr><td>Scotland</td><td class="right">5,374,000</td><td class="right">14</td><td class="right">13,418</td><td class="right">63</td><td class="right">2.50</td><td class="right">29</td></tr>
+    <tr><td>Wales</td><td class="right">3,099,000</td><td class="right">7</td><td class="right">7,842</td><td class="right">22</td><td class="right">2.53</td><td class="right">13</td></tr>
+    <tr><td>Northern Ireland</td><td class="right">1,839,000</td><td class="right">5</td><td class="right">5,218</td><td class="right">17</td><td class="right">2.84</td><td class="right">9</td></tr>
+    <tr><td><strong>UK Total</strong></td><td class="right"><strong>64,528,000</strong></td><td class="right"><strong>141</strong></td><td class="right"><strong>146,343</strong></td><td class="right"><strong>4,123</strong></td><td class="right"><strong>2.27</strong></td><td class="right"><strong>230</strong></td></tr>
+  </table>
+
+  <div class="appendix-number" style="margin-top:6mm;">Appendix A2</div>
+  <h2 class="doc-h2">A2. Commonwealth Partner State Health Indicators</h2>
+
+  <table class="data-table">
+    <caption>Table A2.1 — Selected Commonwealth Partner States: Health System Indicators (2015 Data)</caption>
+    <tr>
+      <th>Country</th>
+      <th class="right">Population (m)</th>
+      <th class="right">Life Expectancy</th>
+      <th class="right">Hospital Beds /1,000</th>
+      <th class="right">Physicians /10,000</th>
+      <th class="right">Health Spend (% GDP)</th>
+      <th class="right">Under-5 Mortality /1,000</th>
+    </tr>
+    <tr><td>India</td><td class="right">1,309.1</td><td class="right">68.3</td><td class="right">0.72</td><td class="right">7.8</td><td class="right">4.0%</td><td class="right">47.7</td></tr>
+    <tr><td>Pakistan</td><td class="right">188.9</td><td class="right">66.4</td><td class="right">0.61</td><td class="right">8.3</td><td class="right">3.4%</td><td class="right">81.1</td></tr>
+    <tr><td>Bangladesh</td><td class="right">160.9</td><td class="right">72.0</td><td class="right">0.43</td><td class="right">3.6</td><td class="right">2.8%</td><td class="right">37.6</td></tr>
+    <tr><td>Nigeria</td><td class="right">181.8</td><td class="right">52.9</td><td class="right">0.53</td><td class="right">3.8</td><td class="right">3.7%</td><td class="right">108.8</td></tr>
+    <tr><td>South Africa</td><td class="right">55.0</td><td class="right">57.7</td><td class="right">2.84</td><td class="right">7.6</td><td class="right">8.8%</td><td class="right">42.7</td></tr>
+    <tr><td>Kenya</td><td class="right">47.2</td><td class="right">62.0</td><td class="right">1.43</td><td class="right">2.0</td><td class="right">5.7%</td><td class="right">52.2</td></tr>
+    <tr><td>Tanzania</td><td class="right">53.5</td><td class="right">64.9</td><td class="right">0.71</td><td class="right">0.3</td><td class="right">5.6%</td><td class="right">66.0</td></tr>
+    <tr><td>Ghana</td><td class="right">27.4</td><td class="right">62.7</td><td class="right">0.89</td><td class="right">1.0</td><td class="right">3.6%</td><td class="right">61.9</td></tr>
+    <tr><td>Australia</td><td class="right">24.1</td><td class="right">82.4</td><td class="right">3.84</td><td class="right">32.7</td><td class="right">9.4%</td><td class="right">3.8</td></tr>
+    <tr><td>Canada</td><td class="right">35.9</td><td class="right">81.7</td><td class="right">2.71</td><td class="right">26.1</td><td class="right">10.4%</td><td class="right">4.9</td></tr>
+    <tr><td>New Zealand</td><td class="right">4.5</td><td class="right">81.6</td><td class="right">2.83</td><td class="right">27.4</td><td class="right">9.4%</td><td class="right">5.7</td></tr>
+    <tr><td>Malaysia</td><td class="right">30.3</td><td class="right">74.9</td><td class="right">1.88</td><td class="right">15.1</td><td class="right">4.2%</td><td class="right">7.0</td></tr>
+    <tr><td>Sri Lanka</td><td class="right">20.7</td><td class="right">75.0</td><td class="right">3.62</td><td class="right">9.3</td><td class="right">3.7%</td><td class="right">9.1</td></tr>
+    <tr><td>Sierra Leone</td><td class="right">7.1</td><td class="right">50.8</td><td class="right">0.41</td><td class="right">0.2</td><td class="right">11.7%</td><td class="right">156.0</td></tr>
+    <tr><td>Liberia</td><td class="right">4.5</td><td class="right">61.4</td><td class="right">0.81</td><td class="right">0.1</td><td class="right">15.3%</td><td class="right">93.6</td></tr>
+    <tr><td>United Kingdom</td><td class="right">65.1</td><td class="right">80.7</td><td class="right">2.83</td><td class="right">27.8</td><td class="right">9.1%</td><td class="right">4.2</td></tr>
+  </table>
+
+  <div class="appendix-number" style="margin-top:6mm;">Appendix A3</div>
+  <h2 class="doc-h2">A3. Historical Pandemic Reference Data</h2>
+
+  <table class="data-table">
+    <caption>Table A3.1 — Major Infectious Disease Outbreaks: Historical Reference Data</caption>
+    <tr>
+      <th>Event</th>
+      <th class="center">Year(s)</th>
+      <th class="right">Global Cases</th>
+      <th class="right">Deaths</th>
+      <th class="right">CFR</th>
+      <th class="right">R₀ (est.)</th>
+    </tr>
+    <tr><td>1918 Influenza Pandemic</td><td class="center">1918–20</td><td class="right">500,000,000</td><td class="right">50–100m</td><td class="right">2.5–10%</td><td class="right">2.0–3.0</td></tr>
+    <tr><td>1957 Asian Influenza</td><td class="center">1957–58</td><td class="right">~500m</td><td class="right">1–2m</td><td class="right">0.2–0.4%</td><td class="right">1.5–2.5</td></tr>
+    <tr><td>1968 Hong Kong Influenza</td><td class="center">1968–70</td><td class="right">~500m</td><td class="right">1–4m</td><td class="right">0.2–0.5%</td><td class="right">1.5–2.5</td></tr>
+    <tr><td>HIV/AIDS (ongoing)</td><td class="center">1981–</td><td class="right">78m (total)</td><td class="right">35m (total)</td><td class="right">~80% (untreated)</td><td class="right">2.0–5.0</td></tr>
+    <tr><td>SARS-CoV</td><td class="center">2002–03</td><td class="right">8,096</td><td class="right">774</td><td class="right">9.6%</td><td class="right">2.0–4.0</td></tr>
+    <tr><td>H1N1 Influenza</td><td class="center">2009–10</td><td class="right">700m–1.4bn</td><td class="right">151–575k</td><td class="right">0.02–0.05%</td><td class="right">1.4–1.6</td></tr>
+    <tr><td>MERS-CoV</td><td class="center">2012–</td><td class="right">1,634</td><td class="right">587</td><td class="right">35.9%</td><td class="right">&lt;1.0 (HtH)</td></tr>
+    <tr><td>West Africa EVD</td><td class="center">2014–16</td><td class="right">28,616</td><td class="right">11,310</td><td class="right">39.5%</td><td class="right">1.5–2.5</td></tr>
+  </table>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>66</span>
+  </div>
+</div>
+
+<!-- APPENDIX B -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">Appendix B: Model Assumptions &amp; Technical Notes</span>
+  </div>
+
+  <h1 class="doc-h1">Appendix B: Model Assumptions and Technical Notes</h1>
+
+  <h2 class="doc-h2">B1. Epidemiological Modelling Framework</h2>
+
+  <p>The epidemiological modelling reported in Section 4 of this report was conducted using a stochastic, age-structured SEIR (Susceptible-Exposed-Infectious-Recovered) model developed by the MRC Centre for Outbreak Analysis and Modelling at Imperial College London. The model was implemented in R (version 3.2.3) using the "EpiModel" package (version 1.3.0), with custom extensions developed by the Centre's technical team for the purposes of this inquiry.</p>
+
+  <h3 class="doc-h3">B1.1 Population Structure</h3>
+  <p>The model stratified the English population (54.2 million persons) into 17 five-year age groups (0–4, 5–9, … 80+), with a residual category for persons aged 85 and above. Age-specific contact rates were derived from the POLYMOD contact survey data (Mossong et al., 2008), adjusted for 2016 household composition data from the Office for National Statistics. The model used a symmetric 17×17 contact matrix, with higher contact rates observed within age groups and between parents and young children.</p>
+
+  <h3 class="doc-h3">B1.2 Key Model Parameters</h3>
+
+  <table class="data-table">
+    <caption>Table B1 — Model Parameters and Sources</caption>
+    <tr>
+      <th>Parameter</th>
+      <th>Symbol</th>
+      <th>Scenario A</th>
+      <th>Scenario B</th>
+      <th>Scenario C</th>
+      <th>Source</th>
+    </tr>
+    <tr><td>Transmission rate</td><td>β</td><td>0.24–0.31</td><td>0.41–0.55</td><td>0.52–0.72</td><td>Calibrated to R₀</td></tr>
+    <tr><td>Incubation period (days)</td><td>1/σ</td><td>4.0</td><td>4.0</td><td>7.0</td><td>Expert elicitation</td></tr>
+    <tr><td>Infectious period (days)</td><td>1/γ</td><td>6.0</td><td>6.5</td><td>10.0</td><td>Expert elicitation</td></tr>
+    <tr><td>Hospitalisation rate</td><td>h</td><td>0.5%</td><td>2.2%</td><td>5.0%</td><td>PHE / literature</td></tr>
+    <tr><td>ICU admission rate (hosp.)</td><td>icu</td><td>8%</td><td>13%</td><td>18%</td><td>PHE / literature</td></tr>
+    <tr><td>CFR — ICU admitted</td><td>δ_ICU</td><td>25%</td><td>38%</td><td>52%</td><td>Expert elicitation</td></tr>
+    <tr><td>CFR — hospitalised (non-ICU)</td><td>δ_hosp</td><td>4%</td><td>8%</td><td>18%</td><td>Expert elicitation</td></tr>
+    <tr><td>CFR — community (untreated)</td><td>δ_comm</td><td>0.15%</td><td>0.6%</td><td>2.4%</td><td>Derived from above</td></tr>
+    <tr><td>Antiviral efficacy (treatment)</td><td>τ</td><td>60%</td><td>55%</td><td>45%</td><td>Published trials</td></tr>
+    <tr><td>NPI effectiveness — school closure</td><td>π_sc</td><td>12–18%</td><td>10–16%</td><td>8–14%</td><td>Literature review</td></tr>
+    <tr><td>NPI effectiveness — social distancing</td><td>π_sd</td><td>18–28%</td><td>15–24%</td><td>12–20%</td><td>Literature review</td></tr>
+  </table>
+
+  <h3 class="doc-h3">B1.3 Uncertainty and Sensitivity Analysis</h3>
+  <p>All model parameters were subject to probabilistic sensitivity analysis using Monte Carlo methods, with 10,000 simulations per scenario. Key parameter distributions were assigned as follows: R₀ — uniform distribution over the range specified in Table 4.1; CFR — triangular distribution with mode at specified point estimate; NPI effectiveness — truncated normal distribution with mean at specified value and standard deviation of 0.04. Results reported in this document represent median outcomes with 95% uncertainty intervals, unless otherwise stated.</p>
+
+  <p>The model's sensitivity to the assumed value of R₀ is substantial: a 10% increase in R₀ increases projected total infections by approximately 18–24% and projected peak hospitalisation demand by 22–31%, reflecting the non-linear dynamics of exponential growth. This sensitivity underscores the importance of rapid response in the initial phase of any outbreak, when interventions can significantly alter R₀ and thus dramatically change outbreak trajectories.</p>
+
+  <h2 class="doc-h2">B2. Economic Modelling Framework</h2>
+
+  <p>The economic impact analysis reported in Section 7 used a dynamic computable general equilibrium (DCGE) model of the UK economy, calibrated to the 2015 National Accounts and Input-Output tables published by the Office for National Statistics. The model contains 35 productive sectors, representative consumers differentiated by income quintile, a detailed public finance module, and a simplified trade module incorporating UK relationships with its ten largest trading partners.</p>
+
+  <h3 class="doc-h3">B2.1 Transmission Mechanisms</h3>
+  <p>Economic impacts were transmitted through the following mechanisms: (1) direct labour supply reduction from illness, death, and caring responsibilities, modelled by age-specific workforce participation rates; (2) demand shocks for specific sectors, derived from behavioural assumptions about social distancing and risk aversion calibrated to 2009 data; (3) supply chain disruption modelled through input-output linkages; (4) policy shock — NPI costs modelled as sector-specific output restrictions; (5) financial sector effects modelled through a simplified credit market module.</p>
+
+  <h3 class="doc-h3">B2.2 Model Limitations</h3>
+  <p>The Committee's economic advisers draw particular attention to three limitations of the modelling: first, the model does not capture general equilibrium effects in international markets, potentially underestimating trade disruption; second, behavioural response — particularly the voluntary reduction in economic activity from risk aversion — is difficult to calibrate from historical data, and the model's assumptions in this area should be treated with caution; third, the model does not include a financial market contagion mechanism, and thus likely underestimates the macroeconomic amplification effects that would arise from a severe pandemic coinciding with financial market stress.</p>
+
+  <h2 class="doc-h2">B3. Composite Vulnerability Index Methodology</h2>
+
+  <p>The Composite Vulnerability Index (CVI) presented in Table 2.3 was constructed using a principal component analysis (PCA) of twelve underlying indicators, each of which was standardised to a 0–100 scale and weighted by its explanatory power in a panel regression of historical outbreak severity against structural country characteristics. The twelve indicators were: (1) HIV prevalence (%); (2) tuberculosis incidence per 100,000; (3) percentage of population with access to improved water sources; (4) percentage with improved sanitation; (5) population per hospital bed; (6) physician density per 10,000; (7) under-5 malnutrition prevalence; (8) DTP3 vaccine coverage (%); (9) percentage urban population; (10) average household size; (11) governance effectiveness (World Bank index); (12) health expenditure per capita (USD PPP).</p>
+
+  <p>The PCA identified three principal components, together explaining 74.3% of total variance. Component 1 (accounting for 38.4% of variance) loaded primarily on healthcare system capacity indicators; Component 2 (21.7%) on environmental and sanitation factors; Component 3 (14.2%) on demographic concentration indicators. Regional CVI scores were computed as population-weighted averages of country-level scores within each region.</p>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>70</span>
+  </div>
+</div>
+
+<!-- APPENDIX C & D -->
+<div class="page">
+  <div class="running-header">
+    <span class="report-title">Public Health Committee · Seventh Session Report</span>
+    <span class="section-name">Appendix C: Witnesses &amp; Appendix D: Glossary</span>
+  </div>
+
+  <h1 class="doc-h1">Appendix C: Witnesses and Written Evidence</h1>
+
+  <h2 class="doc-h2">Oral Evidence</h2>
+
+  <p>The Committee held 14 formal evidence sessions between 22 September 2015 and 9 February 2016. The following witnesses gave oral evidence (listed in order of appearance):</p>
+
+  <p><strong>Session 1 (22 September 2015) — Overview of Pandemic Risk:</strong> Professor Dame Sally Davies, Chief Medical Officer for England; Professor Andrew Langford, London School of Hygiene and Tropical Medicine; Dr. Helena Forsythe, Medical Research Council.</p>
+
+  <p><strong>Session 2 (6 October 2015) — NHS Preparedness:</strong> Simon Stevens, Chief Executive, NHS England; Dr. Paul Cosford, Director for Health Protection and Medical Director, Public Health England; Rt Hon. Dame Pauline Williamson, former Secretary of State for Health.</p>
+
+  <p><strong>Session 3 (20 October 2015) — Ebola: Lessons Learned:</strong> Dr. Jonathan Hayward, former WHO Health Emergencies Cluster; Brigadier James Hartley-Forsythe, Army Medical Directorate; Dr. Aminata Koroma, Ministry of Health, Sierra Leone.</p>
+
+  <p><strong>Session 4 (3 November 2015) — Modelling and Surveillance:</strong> Professor Neil Ramsay, MRC Centre for Outbreak Analysis and Modelling, Imperial College London; Professor Elena Marchetti, University of Edinburgh; Dr. Sarah Kinsella, PHE Modelling and Economics Unit.</p>
+
+  <p><strong>Session 5 (17 November 2015) — Economic Impact:</strong> Professor Jonathan Haskel, Imperial College Business School; Dr. Laura McAllister, National Institute of Economic and Social Research; Mr. Andrew Bateson, HM Treasury Civil Contingencies Unit.</p>
+
+  <p><strong>Session 6 (1 December 2015) — Commonwealth Partner States:</strong> Rt Hon. Harish Rawat, Minister of Health, India (delegation); Dr. Blessing Murungaru, Secretary for Health, Zimbabwe; Dr. Chen Wei-Lin, Ministry of Health, Malaysia.</p>
+
+  <p><strong>Sessions 7–14:</strong> Further sessions covering military MACA capability, AMR, international coordination, NHS frontline evidence, civil society, social media and communication, port health, and critical infrastructure resilience. A full transcript of all sessions is available at www.parliament.uk/phcom.</p>
+
+  <h2 class="doc-h2">Written Evidence</h2>
+
+  <p>83 submissions of written evidence were received. A full list of contributors is published on the Committee's website. The Committee is particularly grateful to Public Health England, NHS England, the Commonwealth Secretariat Health Division, the World Health Organisation European Regional Office, the Wellcome Trust, Médecins Sans Frontières, the British Medical Association, and the Royal College of Emergency Medicine for detailed and substantive submissions.</p>
+
+  <div class="divider"></div>
+
+  <h1 class="doc-h1">Appendix D: Glossary of Terms</h1>
+
+  <table class="data-table">
+    <tr><th>Term</th><th>Definition</th></tr>
+    <tr><td>AMR</td><td>Antimicrobial Resistance — the ability of a microorganism to resist the effects of medication previously used to treat infections caused by it.</td></tr>
+    <tr><td>CFR</td><td>Case Fatality Rate — the proportion of confirmed cases of a disease who die as a result of it within a specified period.</td></tr>
+    <tr><td>COBRA</td><td>Cabinet Office Briefing Rooms — the UK Government's crisis management centre, convened for major emergencies.</td></tr>
+    <tr><td>CVI</td><td>Composite Vulnerability Index — the Committee's multi-indicator measure of population vulnerability to infectious disease, described in Appendix B3.</td></tr>
+    <tr><td>HCID</td><td>High Consequence Infectious Disease — a designation for pathogens characterised by high case fatality rates, no available vaccine or effective treatment, and enhanced transmissibility; managed in specialist designated facilities.</td></tr>
+    <tr><td>IHR</td><td>International Health Regulations (2005) — the WHO's legally binding international instrument governing global health security and emergency notification.</td></tr>
+    <tr><td>MACA</td><td>Military Aid to Civil Authorities — the formal framework through which the UK Armed Forces provide support to civilian government in an emergency.</td></tr>
+    <tr><td>NPI</td><td>Non-Pharmaceutical Intervention — public health measures that do not involve medicines or vaccines, including school closures, social distancing, and travel restrictions.</td></tr>
+    <tr><td>PHE</td><td>Public Health England — the executive agency of the Department of Health responsible for protecting and improving the nation's health and wellbeing.</td></tr>
+    <tr><td>PHEIC</td><td>Public Health Emergency of International Concern — the WHO's highest level of public health alert, declared under the IHR (2005).</td></tr>
+    <tr><td>R₀ (R-naught)</td><td>Basic Reproduction Number — the average number of secondary cases generated by one infectious case in a fully susceptible population. R₀ &gt; 1 indicates growth; R₀ &lt; 1 indicates decline.</td></tr>
+    <tr><td>SEIR</td><td>Susceptible-Exposed-Infectious-Recovered — a compartmental model framework used in epidemiology to model the spread of infectious diseases.</td></tr>
+    <tr><td>VHF</td><td>Viral Haemorrhagic Fever — a clinical syndrome of febrile illness with haemorrhagic manifestations, caused by several distinct virus families including filoviruses (Ebola, Marburg) and arenaviruses (Lassa).</td></tr>
+    <tr><td>WHO</td><td>World Health Organisation — the United Nations' specialised agency for international public health.</td></tr>
+  </table>
+
+  <div class="divider"></div>
+
+  <div style="text-align: center; margin-top: 8mm; padding-top: 6mm; border-top: 2px solid var(--green);">
+    <div style="font-size: 9pt; color: var(--text-light); line-height: 1.8;">
+      <strong>HC 847</strong><br>
+      Published by authority of the House of Commons<br>
+      London: The Stationery Office Limited<br>
+      14 March 2016<br><br>
+      © Parliamentary Copyright House of Commons 2016<br>
+      This publication may be reproduced under the terms of the Open Parliament Licence, which is published at<br>
+      www.parliament.uk/site-information/copyright/open-parliament-licence/
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <span>Public Health Committee · Seventh Session Report · HC 847</span>
+    <span>74</span>
+  </div>
+</div>
+
+</body>
+</html>
